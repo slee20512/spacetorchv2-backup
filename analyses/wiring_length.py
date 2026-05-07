@@ -64,6 +64,9 @@ def process_model_v1(model, positions, src_layer, target_layer, is_swinv2=False)
     for window in tqdm(range(V1__NUM_NBS), desc="V1 | Neighborhood"):
         start_x = np.random.uniform(low=0, high=extent - V1__NB_WIDTH)
         start_y = np.random.uniform(low=0, high=extent - V1__NB_WIDTH)
+        # start_x = rng.uniform(low=0, high=extent - V1__NB_WIDTH)
+        # start_y = rng.uniform(low=0, high=extent - V1__NB_WIDTH)
+
         lims_x = [start_x, start_x + V1__NB_WIDTH]
         lims_y = [start_y, start_y + V1__NB_WIDTH]
 
@@ -123,16 +126,16 @@ def main():
     model = variant.eval_model
 
     is_tdann = "tdann" in cfg.name
-    positions = get_positions(cfg, rescale=is_tdann)
+    positions = get_positions(cfg, rescale=False)
 
     save_dir = Path(cfg.output_dir) / args.src_layer
     save_dir.mkdir(parents=True, exist_ok=True)
 
     is_swinv2 = ("swinv2" in cfg.name)
 
-    if (save_dir / "wiring_length.csv").exists():
-        print(f"Found existing results in {save_dir}, skipping...")
-        return
+    # if (save_dir / "wiring_length.csv").exists():
+    #     print(f"Found existing results in {save_dir}, skipping...")
+    #     return
 
     if args.is_v1:
         df = process_model_v1(model, positions, args.src_layer, args.target_layer, is_swinv2=is_swinv2)
@@ -140,6 +143,9 @@ def main():
         df = process_model_vtc(model, positions, args.src_layer, args.target_layer, is_swinv2=is_swinv2)
 
     df.to_csv(save_dir / "wiring_length.csv")
+
+    mean_wl = df["Wiring Length"].mean()
+    std_wl = df["Wiring Length"].std()
 
     fig, ax = plt.subplots(figsize=(2, 2), ncols=1)
     sns.barplot(
@@ -150,6 +156,13 @@ def main():
     )
     ax.set_xticks([])
     ax.set_ylabel("Wiring Length (mm)")
+    ax.text(
+        0.5, 0.95,
+        f"{mean_wl:.3f} ± {std_wl:.3f}",
+        transform=ax.transAxes,
+        ha="center", va="top",
+        fontsize=6,
+    )
     sns.despine(fig, ax)
     fig.savefig(save_dir / "wiring_length.png", dpi=300, bbox_inches="tight")
 

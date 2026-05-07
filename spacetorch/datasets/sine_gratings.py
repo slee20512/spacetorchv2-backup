@@ -123,11 +123,12 @@ class SineResponses:
                 features -= np.min(features)
             max_per_unit: np.ndarray = np.max(features, axis=0)
             median_of_peak_neuron_firing_rates = np.median(load_ringach_data("maxdc"))
-            ringach_to_features_ratio: float = (
-                median_of_peak_neuron_firing_rates / np.median(max_per_unit)
-            )
-
-            features *= ringach_to_features_ratio
+            median_max = np.median(max_per_unit)
+            if median_max > 0:
+                ringach_to_features_ratio: float = (
+                    median_of_peak_neuron_firing_rates / median_max
+                )
+                features *= ringach_to_features_ratio
 
         self._data = xr.DataArray(
             data=flatten(features),

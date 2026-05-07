@@ -1,0 +1,15 @@
+name: resnet18_simclr_SG_swapon_SineGrating2019_collage_7x7_smooth10
+output_dir: checkpoints/resnet18_simclr_SG/swapon_SineGrating2019_collage_7x7_smooth10
+wandb: false
+spatial_loss:
+  name: 2d_spatial_correlation
+  spatial_weight:
+    layer2.0: 0.0
+  position_dir: /ccn2/u/seojinl/TDANN_SL/positions/simclr_spatial_resnet18_swappedon_SineGrating2019_isoswap_3_lw0/simclr_spatial_resnet18_retinotopy_SineGrating2019_swappedon_SineGrating2019_collage_7x7_smooth10
+variant:
+  name: simclr
+  architecture: resnet18
+  params:
+    config: simclr_config
+    pretrained_weights: /ccn2/u/seojinl/datasets/dataset/tdann/checkpoints/simclr_spatial_resnet18_swappedon_SineGrating2019_isoswap_3_lw0_checkpoints/model_final_checkpoint_phase199.torch
+    dataset_path: /data/ynshah/imagenet/

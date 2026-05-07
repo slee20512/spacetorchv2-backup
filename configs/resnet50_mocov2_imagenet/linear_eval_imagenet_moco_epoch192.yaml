@@ -1,0 +1,20 @@
+name: moco_linear_eval_epoch100_highres
+output_dir: /ccn2/u/seojinl/output/moco_linear_eval_epoch100_highres
+wandb: False
+
+spatial_loss:
+  name: none
+  spatial_weight: {}
+  position_dir: ""
+
+swapopt:
+  num_steps: 0
+  steps_per_neighborhood: 0
+
+variant:
+  name: mocov3_resnet
+  architecture: resnet50
+  params:
+    pretrained_weights: /ccn2/u/seojinl/shaders21k/results/moco_mixup_1_3M_384/checkpoint_0100.pth.tar
+    dataset_path: /data/ynshah/imagenet
+    seed: 0

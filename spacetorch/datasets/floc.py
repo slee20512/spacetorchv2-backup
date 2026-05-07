@@ -103,7 +103,7 @@ class fLocResponses:
         self._drop_scrambled()
 
     def _drop_scrambled(self):
-        self._data = self._data.where(self._data.categories != "scrambled", drop=True)
+        self._data = self._data.where(self._data.coords["categories"] != "scrambled", drop=True)
 
     def selectivity(
         self,
@@ -119,8 +119,8 @@ class fLocResponses:
             off_categories = list(set(self.categories) - set(on_categories))
 
         # get indices of labels that match the "on" and "off" criteria
-        on_indices = self._data.categories.isin(on_categories)
-        off_indices = self._data.categories.isin(off_categories)
+        on_indices = self._data.coords["categories"].isin(on_categories)
+        off_indices = self._data.coords["categories"].isin(off_categories)
 
         return selectivity_fn(
             self._data[on_indices].values, self._data[off_indices].values
@@ -143,12 +143,12 @@ class fLocResponses:
 
         on_responses = []
         for cat in on_categories:
-            responses = self._data[self._data.categories == cat].mean("image_idx")
+            responses = self._data[self._data.coords["categories"] == cat].mean("image_idx")
             on_responses.append(responses.values)
 
         off_responses = []
         for cat in off_categories:
-            responses = self._data[self._data.categories == cat].mean("image_idx")
+            responses = self._data[self._data.coords["categories"] == cat].mean("image_idx")
             off_responses.append(responses.values)
 
         stacked_on_responses = np.stack(on_responses)

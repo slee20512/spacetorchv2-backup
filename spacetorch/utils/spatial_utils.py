@@ -543,10 +543,17 @@ def total_distance_to_nearest_centroid(positions, n_clusters=2) -> float:
 def smoothness(curve: np.ndarray) -> float:
     """
     Summary statistic for the smoothness of a curve. Assumes the curve tracks change
-    in some quantity as a function of cortical distance
+    in some quantity as a function of cortical distance.
+
+    Returns 1 - mean(curve / max(curve)), i.e. the area under the normalized complement.
+    A smooth map produces a slowly-rising difference curve (low mean -> high score).
+    A patchy map produces a fast-rising curve (high mean -> low score).
+
+    The old formula (max - curve[0]) / max only examined the first bin and therefore
+    rewarded maps with locally-uniform patches over maps with gradual gradients.
     """
     nans = np.where(np.isnan(curve))[0]
-    
+
     if len(nans) > 0:
         curve = curve[: nans[0]]
 

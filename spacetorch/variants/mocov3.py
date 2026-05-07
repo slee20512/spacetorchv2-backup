@@ -150,7 +150,7 @@ class MoCov3(BaseArch):
         ngpus_per_node = torch.cuda.device_count()
         if self.cfg.multiprocessing_distributed:
             self.cfg.world_size = ngpus_per_node * self.cfg.world_size
-            mp.spawn(main_worker, nprocs=ngpus_per_node, args=(ngpus_per_node, self.cfg, self.positions, self.layernames))
+            mp.start_processes(main_worker, nprocs=ngpus_per_node, args=(ngpus_per_node, self.cfg, self.positions, self.layernames), start_method="fork")
         else:
             main_worker(self.cfg.gpu, ngpus_per_node, self.cfg, self.positions, self.layernames)
 
@@ -291,6 +291,11 @@ Code modified from the MoCo v3 public repository
 def main_worker(gpu, ngpus_per_node, args, positions, layernames):
     args.gpu = gpu
 
+    # Reset CUDA state for forked workers (see distributed_launcher.py for rationale)
+    import torch.cuda
+    torch.cuda._initialized = False
+    torch.cuda._is_in_bad_fork = lambda: False
+
     # suppress printing if not first GPU on each node
     if args.multiprocessing_distributed and (args.gpu != 0 or args.rank != 0):
         def print_pass(*args):
@@ -427,7 +432,9 @@ def main_worker(gpu, ngpus_per_node, args, positions, layernames):
 
     train_loader = torch.utils.data.DataLoader(
         train_dataset, batch_size=args.batch_size, shuffle=(train_sampler is None),
-        num_workers=args.workers, pin_memory=True, sampler=train_sampler, drop_last=True)
+        num_workers=args.workers, pin_memory=False, sampler=train_sampler, drop_last=True,
+        multiprocessing_context="fork" if args.workers > 0 else None,
+        persistent_workers=(args.workers > 0))
 
     for epoch in range(args.start_epoch, args.epochs):
         if args.distributed:

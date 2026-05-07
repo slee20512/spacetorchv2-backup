@@ -1,0 +1,41 @@
+2 channel Terms of Service accepted
+Channels:
+ - conda-forge
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - done
+Solving environment: | / done
+
+## Package Plan ##
+
+  environment location: /ccn2/u/seojinl/miniconda3/envs/seojinl
+
+  added / updated specs:
+    - libstdcxx-ng
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    ca-certificates-2026.1.4   |       hbd8a1cb_0         143 KB  conda-forge
+    openssl-3.6.1              |       h35e630c_1         3.0 MB  conda-forge
+    ------------------------------------------------------------
+                                           Total:         3.2 MB
+
+The following packages will be UPDATED:
+
+  ca-certificates    pkgs/main/linux-64::ca-certificates-2~ --> conda-forge/noarch::ca-certificates-2026.1.4-hbd8a1cb_0 
+  openssl                                  3.5.4-h26f9b46_0 --> 3.6.1-h35e630c_1 
+
+
+
+Downloading and Extracting Packages: ...working...openssl-3.6.1        | 3.0 MB    |            |   0% 
+ca-certificates-2026 | 143 KB    |            |   0% [A
+ca-certificates-2026 | 143 KB    | ########## | 100% [Aopenssl-3.6.1        | 3.0 MB    | #########4 |  94% openssl-3.6.1        | 3.0 MB    | ########## | 100% 
+ca-certificates-2026 | 143 KB    | ########## | 100% [A
+ca-certificates-2026 | 143 KB    | ########## | 100% [Aopenssl-3.6.1        | 3.0 MB    | ########## | 100%                                                      
+                                                     [A done
+Preparing transaction: \ done
+Verifying transaction: / - \ | done
+Executing transaction: - \ | / - \ | / done

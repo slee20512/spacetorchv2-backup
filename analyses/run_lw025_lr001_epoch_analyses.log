@@ -1,0 +1,1442 @@
+nohup: ignoring input
+bash: /ccn2/u/seojinl/conda_envs/seojinl/lib/libtinfo.so.6: no version information available (required by bash)
+======================================================================
+Model: resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001  (spatial_weight=0.25)
+======================================================================
+
+  Epoch: 009  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch009.yaml
+    [SKIP] epoch009 / layer2.0 / v1_circular_variance
+    [SKIP] epoch009 / layer2.0 / v1_preference_and_smoothness_fft
+    [SKIP] epoch009 / layer2.0 / v1_preferred_orientations
+    [SKIP] epoch009 / layer2.1 / v1_circular_variance
+    [SKIP] epoch009 / layer2.1 / v1_preference_and_smoothness_fft
+    [SKIP] epoch009 / layer2.1 / v1_preferred_orientations
+    [SKIP] epoch009 / layer2.2 / v1_circular_variance
+    [SKIP] epoch009 / layer2.2 / v1_preference_and_smoothness_fft
+    [SKIP] epoch009 / layer2.2 / v1_preferred_orientations
+
+  Epoch: 019  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch019.yaml
+    [SKIP] epoch019 / layer2.0 / v1_circular_variance
+    [SKIP] epoch019 / layer2.0 / v1_preference_and_smoothness_fft
+    [SKIP] epoch019 / layer2.0 / v1_preferred_orientations
+    [SKIP] epoch019 / layer2.1 / v1_circular_variance
+    [SKIP] epoch019 / layer2.1 / v1_preference_and_smoothness_fft
+    [SKIP] epoch019 / layer2.1 / v1_preferred_orientations
+    [SKIP] epoch019 / layer2.2 / v1_circular_variance
+    [SKIP] epoch019 / layer2.2 / v1_preference_and_smoothness_fft
+    [SKIP] epoch019 / layer2.2 / v1_preferred_orientations
+
+  Epoch: 029  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch029.yaml
+    [SKIP] epoch029 / layer2.0 / v1_circular_variance
+    [SKIP] epoch029 / layer2.0 / v1_preference_and_smoothness_fft
+    [SKIP] epoch029 / layer2.0 / v1_preferred_orientations
+    [SKIP] epoch029 / layer2.1 / v1_circular_variance
+    [SKIP] epoch029 / layer2.1 / v1_preference_and_smoothness_fft
+    [SKIP] epoch029 / layer2.1 / v1_preferred_orientations
+    [SKIP] epoch029 / layer2.2 / v1_circular_variance
+    [SKIP] epoch029 / layer2.2 / v1_preference_and_smoothness_fft
+    [SKIP] epoch029 / layer2.2 / v1_preferred_orientations
+
+  Epoch: 039  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch039.yaml
+    [SKIP] epoch039 / layer2.0 / v1_circular_variance
+    [SKIP] epoch039 / layer2.0 / v1_preference_and_smoothness_fft
+    [SKIP] epoch039 / layer2.0 / v1_preferred_orientations
+    [SKIP] epoch039 / layer2.1 / v1_circular_variance
+    [SKIP] epoch039 / layer2.1 / v1_preference_and_smoothness_fft
+    [SKIP] epoch039 / layer2.1 / v1_preferred_orientations
+    [SKIP] epoch039 / layer2.2 / v1_circular_variance
+    [SKIP] epoch039 / layer2.2 / v1_preference_and_smoothness_fft
+    [SKIP] epoch039 / layer2.2 / v1_preferred_orientations
+
+  Epoch: 049  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch049.yaml
+    [SKIP] epoch049 / layer2.0 / v1_circular_variance
+    [SKIP] epoch049 / layer2.0 / v1_preference_and_smoothness_fft
+    [SKIP] epoch049 / layer2.0 / v1_preferred_orientations
+    [SKIP] epoch049 / layer2.1 / v1_circular_variance
+    [SKIP] epoch049 / layer2.1 / v1_preference_and_smoothness_fft
+    [SKIP] epoch049 / layer2.1 / v1_preferred_orientations
+    [SKIP] epoch049 / layer2.2 / v1_circular_variance
+    [SKIP] epoch049 / layer2.2 / v1_preference_and_smoothness_fft
+    [SKIP] epoch049 / layer2.2 / v1_preferred_orientations
+
+  Epoch: 059  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch059.yaml
+    [SKIP] epoch059 / layer2.0 / v1_circular_variance
+    [SKIP] epoch059 / layer2.0 / v1_preference_and_smoothness_fft
+    [SKIP] epoch059 / layer2.0 / v1_preferred_orientations
+    [SKIP] epoch059 / layer2.1 / v1_circular_variance
+    [SKIP] epoch059 / layer2.1 / v1_preference_and_smoothness_fft
+    [SKIP] epoch059 / layer2.1 / v1_preferred_orientations
+    [SKIP] epoch059 / layer2.2 / v1_circular_variance
+    [SKIP] epoch059 / layer2.2 / v1_preference_and_smoothness_fft
+    [SKIP] epoch059 / layer2.2 / v1_preferred_orientations
+
+  Epoch: 069  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch069.yaml
+    [RUN] epoch069 / layer2.0 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:00<00:17,  1.12it/s]batch:  15%|█▌        | 3/20 [00:01<00:05,  3.30it/s]batch:  25%|██▌       | 5/20 [00:01<00:02,  5.03it/s]batch:  30%|███       | 6/20 [00:01<00:02,  5.45it/s]batch:  35%|███▌      | 7/20 [00:01<00:02,  5.02it/s]batch:  40%|████      | 8/20 [00:01<00:02,  4.95it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  5.18it/s]batch:  55%|█████▌    | 11/20 [00:02<00:01,  5.68it/s]batch:  60%|██████    | 12/20 [00:02<00:01,  5.79it/s]batch:  65%|██████▌   | 13/20 [00:02<00:01,  5.56it/s]batch:  70%|███████   | 14/20 [00:02<00:01,  5.45it/s]batch:  75%|███████▌  | 15/20 [00:03<00:00,  5.58it/s]batch:  80%|████████  | 16/20 [00:03<00:00,  6.30it/s]batch:  90%|█████████ | 18/20 [00:03<00:00,  7.59it/s]batch: 100%|██████████| 20/20 [00:03<00:00,  8.63it/s]batch: 100%|██████████| 20/20 [00:03<00:00,  5.54it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.0', 'selectivity_threshold': np.float64(0.6505058889478269), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(3.6412203718478273), np.float64(8.264827962310264), np.float64(12.594047607024914), np.float64(11.623526797887273), np.float64(8.989941324392287), np.float64(13.415607105706986), np.float64(12.78820226421192), np.float64(17.607731849443038), np.float64(11.074894717175491)], 'per_selective': np.float64(46.146314971301024)}
+    [RUN] epoch069 / layer2.0 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch069.yaml and layer=layer2.0
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch069 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.0/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.0/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.0/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.0/v1_preference_topk.png
+    [RUN] epoch069 / layer2.0 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch069 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(24.751016641511217), np.float64(9.61660871184641), np.float64(27.064762079480104), np.float64(13.816595925651054), np.float64(24.751016641511217)], 'card_ind': np.float64(0.7656679536250254)}
+    [RUN] epoch069 / layer2.1 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:20,  1.08s/it]batch:  10%|█         | 2/20 [00:01<00:09,  1.96it/s]batch:  20%|██        | 4/20 [00:01<00:04,  3.92it/s]batch:  25%|██▌       | 5/20 [00:01<00:03,  4.36it/s]batch:  30%|███       | 6/20 [00:01<00:03,  4.19it/s]batch:  35%|███▌      | 7/20 [00:02<00:02,  4.47it/s]batch:  40%|████      | 8/20 [00:02<00:02,  4.92it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  5.07it/s]batch:  50%|█████     | 10/20 [00:02<00:01,  5.03it/s]batch:  55%|█████▌    | 11/20 [00:02<00:01,  5.06it/s]batch:  60%|██████    | 12/20 [00:02<00:01,  5.23it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  6.01it/s]batch:  75%|███████▌  | 15/20 [00:03<00:00,  7.71it/s]batch:  85%|████████▌ | 17/20 [00:03<00:00,  8.67it/s]batch:  95%|█████████▌| 19/20 [00:03<00:00,  8.47it/s]batch: 100%|██████████| 20/20 [00:03<00:00,  6.83it/s]batch: 100%|██████████| 20/20 [00:03<00:00,  5.08it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.1', 'selectivity_threshold': np.float64(0.6654264211617061), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(2.205247963890203), np.float64(7.332525383375628), np.float64(10.320084809444412), np.float64(11.876358355324248), np.float64(12.147333638633839), np.float64(11.467744832873274), np.float64(13.791908187198127), np.float64(16.62513061717088), np.float64(14.233666212089394)], 'per_selective': np.float64(47.32915138711735)}
+    [RUN] epoch069 / layer2.1 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch069.yaml and layer=layer2.1
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch069 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.1/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.1/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.1/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.1/v1_preference_topk.png
+    [RUN] epoch069 / layer2.1 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch069 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(27.718076003446978), np.float64(10.971343957471083), np.float64(21.923025573181537), np.float64(11.669478462453425), np.float64(27.718076003446978)], 'card_ind': np.float64(0.7735917758007549)}
+    [RUN] epoch069 / layer2.2 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:22,  1.21s/it]batch:  10%|█         | 2/20 [00:01<00:11,  1.60it/s]batch:  15%|█▌        | 3/20 [00:01<00:07,  2.23it/s]batch:  20%|██        | 4/20 [00:01<00:05,  2.78it/s]batch:  25%|██▌       | 5/20 [00:02<00:04,  3.32it/s]batch:  30%|███       | 6/20 [00:02<00:03,  3.71it/s]batch:  35%|███▌      | 7/20 [00:02<00:03,  4.26it/s]batch:  40%|████      | 8/20 [00:02<00:02,  4.86it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  5.48it/s]batch:  50%|█████     | 10/20 [00:02<00:01,  6.36it/s]batch:  55%|█████▌    | 11/20 [00:03<00:01,  5.08it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  5.73it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  5.90it/s]batch:  70%|███████   | 14/20 [00:03<00:01,  5.38it/s]batch:  75%|███████▌  | 15/20 [00:03<00:01,  4.98it/s]batch:  80%|████████  | 16/20 [00:04<00:00,  5.07it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  5.01it/s]batch:  90%|█████████ | 18/20 [00:04<00:00,  4.57it/s]batch:  95%|█████████▌| 19/20 [00:04<00:00,  4.96it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  5.47it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.07it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.2', 'selectivity_threshold': np.float64(0.6992944962646789), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(3.709877529894427), np.float64(6.351344836947559), np.float64(6.727102504966548), np.float64(8.132705125375187), np.float64(9.39444913824381), np.float64(12.022469344415775), np.float64(14.627908569862763), np.float64(19.822549012145522), np.float64(19.21159393814841)], 'per_selective': np.float64(42.48046875)}
+    [RUN] epoch069 / layer2.2 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch069.yaml and layer=layer2.2
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch069 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.2/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.2/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.2/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch069_analysis/layer2.2/v1_preference_topk.png
+    [RUN] epoch069 / layer2.2 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch069 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(25.567803904691104), np.float64(10.860900269963613), np.float64(25.04181501623694), np.float64(12.96167690441723), np.float64(25.567803904691104)], 'card_ind': np.float64(0.7617742282561916)}
+
+  Epoch: 079  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch079.yaml
+    [RUN] epoch079 / layer2.0 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:00<00:15,  1.19it/s]batch:  15%|█▌        | 3/20 [00:01<00:04,  3.60it/s]batch:  20%|██        | 4/20 [00:01<00:03,  4.55it/s]batch:  25%|██▌       | 5/20 [00:01<00:03,  4.80it/s]batch:  30%|███       | 6/20 [00:01<00:02,  5.14it/s]batch:  35%|███▌      | 7/20 [00:01<00:02,  5.39it/s]batch:  40%|████      | 8/20 [00:01<00:01,  6.03it/s]batch:  45%|████▌     | 9/20 [00:01<00:01,  5.63it/s]batch:  50%|█████     | 10/20 [00:02<00:01,  5.32it/s]batch:  55%|█████▌    | 11/20 [00:02<00:01,  5.20it/s]batch:  60%|██████    | 12/20 [00:02<00:01,  5.65it/s]batch:  65%|██████▌   | 13/20 [00:02<00:01,  6.10it/s]batch:  75%|███████▌  | 15/20 [00:02<00:00,  7.32it/s]batch:  80%|████████  | 16/20 [00:02<00:00,  7.35it/s]batch:  85%|████████▌ | 17/20 [00:03<00:00,  6.97it/s]batch:  90%|█████████ | 18/20 [00:03<00:00,  5.12it/s]batch:  95%|█████████▌| 19/20 [00:03<00:00,  5.22it/s]batch: 100%|██████████| 20/20 [00:03<00:00,  5.41it/s]batch: 100%|██████████| 20/20 [00:03<00:00,  5.05it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.0', 'selectivity_threshold': np.float64(0.6571816171134259), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(3.6010647415279444), np.float64(6.852761169199124), np.float64(12.449964206132346), np.float64(11.867935752528256), np.float64(9.997328063400518), np.float64(12.861593684146847), np.float64(12.049929924681637), np.float64(18.074894887022456), np.float64(12.244527571360873)], 'per_selective': np.float64(46.68940330038265)}
+    [RUN] epoch079 / layer2.0 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch079.yaml and layer=layer2.0
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch079 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.0/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.0/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.0/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.0/v1_preference_topk.png
+    [RUN] epoch079 / layer2.0 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch079 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(24.37750207429467), np.float64(9.913033275318268), np.float64(29.026157065313047), np.float64(12.305805510779349), np.float64(24.37750207429467)], 'card_ind': np.float64(0.7778116121390238)}
+    [RUN] epoch079 / layer2.1 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:22,  1.19s/it]batch:  10%|█         | 2/20 [00:01<00:11,  1.55it/s]batch:  15%|█▌        | 3/20 [00:01<00:07,  2.31it/s]batch:  20%|██        | 4/20 [00:01<00:05,  3.18it/s]batch:  25%|██▌       | 5/20 [00:01<00:04,  3.55it/s]batch:  30%|███       | 6/20 [00:02<00:03,  3.67it/s]batch:  35%|███▌      | 7/20 [00:02<00:03,  4.00it/s]batch:  40%|████      | 8/20 [00:02<00:02,  4.24it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  4.98it/s]batch:  50%|█████     | 10/20 [00:02<00:01,  5.58it/s]batch:  55%|█████▌    | 11/20 [00:03<00:01,  4.86it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  4.11it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  4.01it/s]batch:  70%|███████   | 14/20 [00:04<00:01,  3.86it/s]batch:  75%|███████▌  | 15/20 [00:04<00:01,  3.67it/s]batch:  80%|████████  | 16/20 [00:04<00:01,  4.00it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  4.30it/s]batch:  90%|█████████ | 18/20 [00:05<00:00,  3.66it/s]batch:  95%|█████████▌| 19/20 [00:05<00:00,  2.96it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  3.14it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  3.35it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.1', 'selectivity_threshold': np.float64(0.6713251420621115), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(1.7352228994770043), np.float64(6.980616006659532), np.float64(9.873413237589917), np.float64(12.930927602897604), np.float64(11.327782036976593), np.float64(11.712375038902088), np.float64(12.687014672729067), np.float64(18.03285739949345), np.float64(14.719791105274743)], 'per_selective': np.float64(47.141810825892854)}
+    [RUN] epoch079 / layer2.1 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch079.yaml and layer=layer2.1
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch079 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.1/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.1/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.1/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.1/v1_preference_topk.png
+    [RUN] epoch079 / layer2.1 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch079 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(27.553122211234655), np.float64(10.998769928366418), np.float64(22.416970164733122), np.float64(11.478015484431152), np.float64(27.553122211234655)], 'card_ind': np.float64(0.7752321458720243)}
+    [RUN] epoch079 / layer2.2 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:28,  1.52s/it]batch:  10%|█         | 2/20 [00:01<00:13,  1.30it/s]batch:  15%|█▌        | 3/20 [00:02<00:09,  1.88it/s]batch:  20%|██        | 4/20 [00:02<00:06,  2.52it/s]batch:  25%|██▌       | 5/20 [00:02<00:05,  2.63it/s]batch:  30%|███       | 6/20 [00:02<00:04,  3.13it/s]batch:  35%|███▌      | 7/20 [00:02<00:03,  3.71it/s]batch:  40%|████      | 8/20 [00:03<00:02,  4.28it/s]batch:  50%|█████     | 10/20 [00:03<00:01,  6.09it/s]batch:  55%|█████▌    | 11/20 [00:03<00:01,  5.48it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  4.24it/s]batch:  65%|██████▌   | 13/20 [00:04<00:01,  4.34it/s]batch:  70%|███████   | 14/20 [00:04<00:01,  4.67it/s]batch:  75%|███████▌  | 15/20 [00:04<00:01,  4.54it/s]batch:  80%|████████  | 16/20 [00:04<00:00,  4.30it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  4.68it/s]batch:  90%|█████████ | 18/20 [00:05<00:00,  5.18it/s]batch:  95%|█████████▌| 19/20 [00:05<00:00,  5.93it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  3.69it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.2', 'selectivity_threshold': np.float64(0.7059671328291818), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(3.6372288214315547), np.float64(5.940807075004873), np.float64(6.355658713023406), np.float64(7.8386457460622), np.float64(9.00853242752752), np.float64(12.134979915510996), np.float64(15.272058134914108), np.float64(21.204006267069282), np.float64(18.60808289945606)], 'per_selective': np.float64(41.980976961096935)}
+    [RUN] epoch079 / layer2.2 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch079.yaml and layer=layer2.2
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch079 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.2/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.2/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.2/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch079_analysis/layer2.2/v1_preference_topk.png
+    [RUN] epoch079 / layer2.2 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch079 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(25.972950258206495), np.float64(10.640633881161857), np.float64(24.948625894492405), np.float64(12.464839707932745), np.float64(25.972950258206495)], 'card_ind': np.float64(0.768945264109054)}
+
+  Epoch: 089  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch089.yaml
+    [RUN] epoch089 / layer2.0 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:00<00:18,  1.03it/s]batch:  10%|█         | 2/20 [00:01<00:09,  1.97it/s]batch:  15%|█▌        | 3/20 [00:01<00:06,  2.67it/s]batch:  20%|██        | 4/20 [00:01<00:04,  3.27it/s]batch:  25%|██▌       | 5/20 [00:01<00:03,  3.80it/s]batch:  30%|███       | 6/20 [00:01<00:03,  4.17it/s]batch:  35%|███▌      | 7/20 [00:02<00:03,  4.25it/s]batch:  40%|████      | 8/20 [00:02<00:02,  4.68it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  4.85it/s]batch:  50%|█████     | 10/20 [00:02<00:01,  5.76it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  5.22it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  4.85it/s]batch:  70%|███████   | 14/20 [00:03<00:01,  4.74it/s]batch:  75%|███████▌  | 15/20 [00:03<00:00,  5.05it/s]batch:  80%|████████  | 16/20 [00:03<00:00,  5.02it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  4.92it/s]batch:  90%|█████████ | 18/20 [00:04<00:00,  4.81it/s]batch:  95%|█████████▌| 19/20 [00:04<00:00,  5.13it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  5.84it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.21it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.0', 'selectivity_threshold': np.float64(0.6602372818303924), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(3.214259587660593), np.float64(6.435834630355103), np.float64(12.143403099230364), np.float64(12.652710123832996), np.float64(9.450811132609019), np.float64(12.752603923606468), np.float64(13.808299762121583), np.float64(17.675400647291642), np.float64(11.866677093292232)], 'per_selective': np.float64(46.478146922831634)}
+    [RUN] epoch089 / layer2.0 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch089.yaml and layer=layer2.0
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch089 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.0/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.0/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.0/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.0/v1_preference_topk.png
+    [RUN] epoch089 / layer2.0 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch089 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(24.98001211722167), np.float64(10.722081284978795), np.float64(28.614072022773733), np.float64(10.703822457804128), np.float64(24.98001211722167)], 'card_ind': np.float64(0.7857409625721707)}
+    [RUN] epoch089 / layer2.1 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:00<00:18,  1.03it/s]batch:  10%|█         | 2/20 [00:01<00:08,  2.05it/s]batch:  15%|█▌        | 3/20 [00:01<00:05,  2.93it/s]batch:  20%|██        | 4/20 [00:01<00:04,  3.67it/s]batch:  25%|██▌       | 5/20 [00:01<00:03,  4.12it/s]batch:  30%|███       | 6/20 [00:01<00:03,  4.62it/s]batch:  35%|███▌      | 7/20 [00:01<00:02,  5.05it/s]batch:  40%|████      | 8/20 [00:02<00:02,  5.58it/s]batch:  45%|████▌     | 9/20 [00:02<00:01,  5.96it/s]batch:  50%|█████     | 10/20 [00:02<00:01,  6.67it/s]batch:  60%|██████    | 12/20 [00:02<00:00,  8.51it/s]batch:  65%|██████▌   | 13/20 [00:02<00:01,  6.94it/s]batch:  70%|███████   | 14/20 [00:02<00:00,  6.16it/s]batch:  75%|███████▌  | 15/20 [00:03<00:00,  5.39it/s]batch:  80%|████████  | 16/20 [00:03<00:00,  5.11it/s]batch:  85%|████████▌ | 17/20 [00:03<00:00,  5.25it/s]batch:  90%|█████████ | 18/20 [00:03<00:00,  5.06it/s]batch:  95%|█████████▌| 19/20 [00:03<00:00,  5.29it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  5.48it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.69it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.1', 'selectivity_threshold': np.float64(0.6718251482629833), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(2.3445335057861802), np.float64(7.246050972952355), np.float64(8.795347814993798), np.float64(11.914908666513412), np.float64(11.838618491020746), np.float64(12.287265350871653), np.float64(13.414187446476886), np.float64(17.21909679505478), np.float64(14.93999095633019)], 'per_selective': np.float64(46.69886997767857)}
+    [RUN] epoch089 / layer2.1 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch089.yaml and layer=layer2.1
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch089 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.1/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.1/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.1/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.1/v1_preference_topk.png
+    [RUN] epoch089 / layer2.1 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch089 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(28.620651220493237), np.float64(10.871767037717287), np.float64(21.534908965791296), np.float64(10.35202155550494), np.float64(28.620651220493237)], 'card_ind': np.float64(0.7877621140677777)}
+    [RUN] epoch089 / layer2.2 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:23,  1.24s/it]batch:  10%|█         | 2/20 [00:01<00:10,  1.68it/s]batch:  15%|█▌        | 3/20 [00:01<00:06,  2.46it/s]batch:  20%|██        | 4/20 [00:01<00:05,  2.74it/s]batch:  25%|██▌       | 5/20 [00:02<00:04,  3.25it/s]batch:  30%|███       | 6/20 [00:02<00:03,  3.59it/s]batch:  35%|███▌      | 7/20 [00:02<00:03,  3.88it/s]batch:  40%|████      | 8/20 [00:02<00:03,  3.92it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  4.34it/s]batch:  50%|█████     | 10/20 [00:03<00:02,  4.98it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  6.49it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  5.46it/s]batch:  75%|███████▌  | 15/20 [00:03<00:00,  5.44it/s]batch:  80%|████████  | 16/20 [00:04<00:00,  5.04it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  4.80it/s]batch:  90%|█████████ | 18/20 [00:04<00:00,  4.79it/s]batch:  95%|█████████▌| 19/20 [00:04<00:00,  4.70it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  4.43it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  3.86it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.2', 'selectivity_threshold': np.float64(0.7035564675771647), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(3.5003174457473745), np.float64(6.231880732190528), np.float64(6.1931243035954235), np.float64(7.279324210274023), np.float64(9.445604587537257), np.float64(11.940039725339311), np.float64(14.770278918797633), np.float64(21.444798861784886), np.float64(19.194631214733562)], 'per_selective': np.float64(41.552734375)}
+    [RUN] epoch089 / layer2.2 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch089.yaml and layer=layer2.2
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch089 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.2/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.2/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.2/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch089_analysis/layer2.2/v1_preference_topk.png
+    [RUN] epoch089 / layer2.2 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch089 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(26.502152708520832), np.float64(10.394541606869208), np.float64(24.093065116392207), np.float64(12.508087859696918), np.float64(26.502152708520832)], 'card_ind': np.float64(0.7709737053343387)}
+
+  Epoch: 099  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch099.yaml
+    [RUN] epoch099 / layer2.0 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:20,  1.08s/it]batch:  10%|█         | 2/20 [00:01<00:10,  1.72it/s]batch:  15%|█▌        | 3/20 [00:01<00:07,  2.41it/s]batch:  20%|██        | 4/20 [00:01<00:05,  3.07it/s]batch:  25%|██▌       | 5/20 [00:01<00:04,  3.54it/s]batch:  30%|███       | 6/20 [00:02<00:03,  3.78it/s]batch:  35%|███▌      | 7/20 [00:02<00:03,  4.03it/s]batch:  40%|████      | 8/20 [00:02<00:02,  4.51it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  5.28it/s]batch:  50%|█████     | 10/20 [00:02<00:01,  5.86it/s]batch:  55%|█████▌    | 11/20 [00:02<00:01,  5.43it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  4.29it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  4.51it/s]batch:  70%|███████   | 14/20 [00:03<00:01,  4.97it/s]batch:  75%|███████▌  | 15/20 [00:03<00:00,  5.21it/s]batch:  80%|████████  | 16/20 [00:04<00:00,  4.80it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  4.61it/s]batch:  90%|█████████ | 18/20 [00:04<00:00,  4.66it/s]batch:  95%|█████████▌| 19/20 [00:04<00:00,  4.79it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  5.31it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.04it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.0', 'selectivity_threshold': np.float64(0.6670762492733707), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(2.9036488935050757), np.float64(5.937696640713251), np.float64(12.042687934820789), np.float64(11.941098130191632), np.float64(9.693739591467468), np.float64(12.816488884508564), np.float64(13.879896590676482), np.float64(18.40266458432838), np.float64(12.382078749788354)], 'per_selective': np.float64(45.58254942602041)}
+    [RUN] epoch099 / layer2.0 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch099.yaml and layer=layer2.0
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch099 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.0/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.0/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.0/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.0/v1_preference_topk.png
+    [RUN] epoch099 / layer2.0 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch099 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(24.954860128232966), np.float64(9.46686857083181), np.float64(29.525186262088827), np.float64(11.098224910613435), np.float64(24.954860128232966)], 'card_ind': np.float64(0.7943490651855476)}
+    [RUN] epoch099 / layer2.1 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:26,  1.41s/it]batch:  10%|█         | 2/20 [00:01<00:13,  1.32it/s]batch:  15%|█▌        | 3/20 [00:01<00:08,  1.96it/s]batch:  20%|██        | 4/20 [00:02<00:06,  2.55it/s]batch:  25%|██▌       | 5/20 [00:02<00:04,  3.15it/s]batch:  30%|███       | 6/20 [00:02<00:03,  3.63it/s]batch:  40%|████      | 8/20 [00:02<00:02,  5.50it/s]batch:  45%|████▌     | 9/20 [00:02<00:01,  5.53it/s]batch:  50%|█████     | 10/20 [00:03<00:02,  4.03it/s]batch:  55%|█████▌    | 11/20 [00:03<00:02,  4.17it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  4.64it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  5.08it/s]batch:  70%|███████   | 14/20 [00:04<00:01,  5.11it/s]batch:  75%|███████▌  | 15/20 [00:04<00:00,  5.19it/s]batch:  80%|████████  | 16/20 [00:04<00:00,  4.88it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  5.35it/s]batch:  90%|█████████ | 18/20 [00:04<00:00,  4.83it/s]batch:  95%|█████████▌| 19/20 [00:05<00:00,  4.88it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  5.33it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  3.81it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.1', 'selectivity_threshold': np.float64(0.6793810789379698), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(1.8297071710883537), np.float64(5.577008068894978), np.float64(9.811220688697233), np.float64(11.384339524958014), np.float64(12.379376965135808), np.float64(12.762239086787975), np.float64(14.165140858409202), np.float64(16.976247900698294), np.float64(15.114719735330143)], 'per_selective': np.float64(46.2345045440051)}
+    [RUN] epoch099 / layer2.1 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch099.yaml and layer=layer2.1
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch099 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.1/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.1/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.1/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.1/v1_preference_topk.png
+    [RUN] epoch099 / layer2.1 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch099 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(27.698346153378782), np.float64(10.6461059871435), np.float64(23.39032481499034), np.float64(10.566876891108599), np.float64(27.698346153378782)], 'card_ind': np.float64(0.787870171217479)}
+    [RUN] epoch099 / layer2.2 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:21,  1.14s/it]batch:  10%|█         | 2/20 [00:01<00:11,  1.63it/s]batch:  15%|█▌        | 3/20 [00:01<00:06,  2.51it/s]batch:  20%|██        | 4/20 [00:01<00:04,  3.48it/s]batch:  25%|██▌       | 5/20 [00:01<00:03,  4.33it/s]batch:  35%|███▌      | 7/20 [00:02<00:02,  5.63it/s]batch:  40%|████      | 8/20 [00:02<00:02,  5.01it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  5.20it/s]batch:  50%|█████     | 10/20 [00:02<00:01,  5.07it/s]batch:  55%|█████▌    | 11/20 [00:02<00:01,  5.16it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  5.11it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  4.98it/s]batch:  70%|███████   | 14/20 [00:03<00:01,  5.10it/s]batch:  75%|███████▌  | 15/20 [00:03<00:00,  5.25it/s]batch:  80%|████████  | 16/20 [00:03<00:00,  5.17it/s]batch:  85%|████████▌ | 17/20 [00:03<00:00,  5.68it/s]batch:  95%|█████████▌| 19/20 [00:04<00:00,  5.17it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.84it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.26it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.2', 'selectivity_threshold': np.float64(0.7094544221422723), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(3.1700595067556776), np.float64(5.368031662563482), np.float64(7.193294270668265), np.float64(7.116216922027642), np.float64(9.180064349444358), np.float64(12.805488718563723), np.float64(14.249674829935422), np.float64(21.932308846907652), np.float64(18.984860893133778)], 'per_selective': np.float64(41.63818359375)}
+    [RUN] epoch099 / layer2.2 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch099.yaml and layer=layer2.2
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch099 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.2/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.2/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.2/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch099_analysis/layer2.2/v1_preference_topk.png
+    [RUN] epoch099 / layer2.2 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch099 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(25.458460991963054), np.float64(10.69495631238005), np.float64(25.86696860707784), np.float64(12.521153096615997), np.float64(25.458460991963054)], 'card_ind': np.float64(0.7678389059100396)}
+
+  Epoch: 109  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch109.yaml
+    [RUN] epoch109 / layer2.0 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:24,  1.29s/it]batch:  10%|█         | 2/20 [00:01<00:11,  1.62it/s]batch:  15%|█▌        | 3/20 [00:01<00:07,  2.41it/s]batch:  20%|██        | 4/20 [00:01<00:05,  2.89it/s]batch:  25%|██▌       | 5/20 [00:02<00:05,  2.92it/s]batch:  30%|███       | 6/20 [00:02<00:03,  3.54it/s]batch:  35%|███▌      | 7/20 [00:02<00:03,  3.79it/s]batch:  40%|████      | 8/20 [00:02<00:03,  3.95it/s]batch:  45%|████▌     | 9/20 [00:03<00:02,  4.05it/s]batch:  50%|█████     | 10/20 [00:03<00:02,  4.41it/s]batch:  55%|█████▌    | 11/20 [00:03<00:02,  4.22it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  4.69it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  5.36it/s]batch:  70%|███████   | 14/20 [00:03<00:01,  5.22it/s]batch:  75%|███████▌  | 15/20 [00:04<00:01,  4.96it/s]batch:  80%|████████  | 16/20 [00:04<00:00,  5.06it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  5.13it/s]batch:  90%|█████████ | 18/20 [00:04<00:00,  4.81it/s]batch:  95%|█████████▌| 19/20 [00:05<00:00,  4.93it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  5.27it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  3.80it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.0', 'selectivity_threshold': np.float64(0.6766896504384889), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(2.3556738593579207), np.float64(5.712572365491276), np.float64(9.703048459576536), np.float64(12.768966843447634), np.float64(11.087354762965063), np.float64(12.345147969717825), np.float64(13.581180923849237), np.float64(19.220375693291768), np.float64(13.225679122302742)], 'per_selective': np.float64(45.59126873405612)}
+    [RUN] epoch109 / layer2.0 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch109.yaml and layer=layer2.0
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch109 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.0/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.0/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.0/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.0/v1_preference_topk.png
+    [RUN] epoch109 / layer2.0 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch109 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(25.81849936185934), np.float64(9.72150198159468), np.float64(28.81440182709747), np.float64(9.827097467589171), np.float64(25.81849936185934)], 'card_ind': np.float64(0.8045140055081614)}
+    [RUN] epoch109 / layer2.1 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:27,  1.44s/it]batch:  10%|█         | 2/20 [00:01<00:12,  1.43it/s]batch:  15%|█▌        | 3/20 [00:01<00:07,  2.20it/s]batch:  20%|██        | 4/20 [00:02<00:05,  2.72it/s]batch:  25%|██▌       | 5/20 [00:02<00:04,  3.18it/s]batch:  30%|███       | 6/20 [00:02<00:03,  4.13it/s]batch:  35%|███▌      | 7/20 [00:02<00:02,  4.69it/s]batch:  40%|████      | 8/20 [00:02<00:02,  4.94it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  4.87it/s]batch:  50%|█████     | 10/20 [00:03<00:01,  5.28it/s]batch:  55%|█████▌    | 11/20 [00:03<00:01,  5.73it/s]batch:  65%|██████▌   | 13/20 [00:03<00:00,  7.70it/s]batch:  70%|███████   | 14/20 [00:03<00:00,  6.50it/s]batch:  75%|███████▌  | 15/20 [00:03<00:01,  4.51it/s]batch:  80%|████████  | 16/20 [00:04<00:00,  4.11it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  4.40it/s]batch:  90%|█████████ | 18/20 [00:04<00:00,  4.82it/s]batch:  95%|█████████▌| 19/20 [00:04<00:00,  3.88it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  3.91it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  3.75it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.1', 'selectivity_threshold': np.float64(0.6904510313578173), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(1.149175734013279), np.float64(5.002398323697962), np.float64(8.706672388982858), np.float64(10.51425109186842), np.float64(13.580823508621343), np.float64(12.984272045643888), np.float64(14.899144177122517), np.float64(17.381535432076948), np.float64(15.781727297972786)], 'per_selective': np.float64(46.90389827806122)}
+    [RUN] epoch109 / layer2.1 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch109.yaml and layer=layer2.1
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch109 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.1/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.1/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.1/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.1/v1_preference_topk.png
+    [RUN] epoch109 / layer2.1 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch109 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(28.799063047872696), np.float64(11.420900355428671), np.float64(21.200936952127304), np.float64(9.780036596698633), np.float64(28.799063047872696)], 'card_ind': np.float64(0.787990630478727)}
+    [RUN] epoch109 / layer2.2 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:23,  1.25s/it]batch:  10%|█         | 2/20 [00:01<00:10,  1.71it/s]batch:  15%|█▌        | 3/20 [00:01<00:07,  2.38it/s]batch:  20%|██        | 4/20 [00:01<00:06,  2.46it/s]batch:  25%|██▌       | 5/20 [00:02<00:05,  3.00it/s]batch:  30%|███       | 6/20 [00:02<00:04,  3.31it/s]batch:  35%|███▌      | 7/20 [00:02<00:03,  3.74it/s]batch:  40%|████      | 8/20 [00:02<00:02,  4.38it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  4.55it/s]batch:  50%|█████     | 10/20 [00:03<00:02,  4.97it/s]batch:  55%|█████▌    | 11/20 [00:03<00:01,  4.62it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  4.36it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  4.23it/s]batch:  70%|███████   | 14/20 [00:04<00:01,  4.41it/s]batch:  75%|███████▌  | 15/20 [00:04<00:01,  4.61it/s]batch:  80%|████████  | 16/20 [00:04<00:00,  4.52it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  4.32it/s]batch:  90%|█████████ | 18/20 [00:04<00:00,  4.61it/s]batch:  95%|█████████▌| 19/20 [00:05<00:00,  5.17it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  4.01it/s]batch: 100%|██████████| 20/20 [00:05<00:00,  3.59it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.2', 'selectivity_threshold': np.float64(0.7177280607834787), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(3.0574623365226032), np.float64(4.955136708209554), np.float64(6.521695272584216), np.float64(7.24974655644604), np.float64(9.387750984773211), np.float64(12.0755135699479), np.float64(15.896080577397372), np.float64(21.75302240894946), np.float64(19.103591585169642)], 'per_selective': np.float64(41.11054089604592)}
+    [RUN] epoch109 / layer2.2 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch109.yaml and layer=layer2.2
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch109 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.2/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.2/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.2/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch109_analysis/layer2.2/v1_preference_topk.png
+    [RUN] epoch109 / layer2.2 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch109 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(26.433197756231085), np.float64(11.516664417757386), np.float64(23.28970449332074), np.float64(12.327235576459703), np.float64(26.433197756231085)], 'card_ind': np.float64(0.7615610000578291)}
+
+  Epoch: 119  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch119.yaml
+    [RUN] epoch119 / layer2.0 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:20,  1.08s/it]batch:  15%|█▌        | 3/20 [00:01<00:06,  2.79it/s]batch:  20%|██        | 4/20 [00:01<00:04,  3.42it/s]batch:  25%|██▌       | 5/20 [00:01<00:04,  3.52it/s]batch:  30%|███       | 6/20 [00:01<00:03,  3.93it/s]batch:  35%|███▌      | 7/20 [00:02<00:03,  4.15it/s]batch:  40%|████      | 8/20 [00:02<00:02,  4.33it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  4.27it/s]batch:  50%|█████     | 10/20 [00:02<00:02,  4.31it/s]batch:  55%|█████▌    | 11/20 [00:02<00:01,  4.66it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  5.25it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  5.61it/s]batch:  70%|███████   | 14/20 [00:03<00:00,  6.04it/s]batch:  75%|███████▌  | 15/20 [00:03<00:00,  6.16it/s]batch:  80%|████████  | 16/20 [00:03<00:00,  4.55it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  4.49it/s]batch:  90%|█████████ | 18/20 [00:04<00:00,  4.55it/s]batch:  95%|█████████▌| 19/20 [00:04<00:00,  4.52it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.37it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.07it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.0', 'selectivity_threshold': np.float64(0.6813443586391372), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(2.147775463983341), np.float64(5.916389264669372), np.float64(9.348827311556644), np.float64(11.571843317271885), np.float64(11.97717956902623), np.float64(12.222914671652303), np.float64(14.404383711562724), np.float64(18.94972310467302), np.float64(13.460963585604482)], 'per_selective': np.float64(45.320721061862244)}
+    [RUN] epoch119 / layer2.0 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch119.yaml and layer=layer2.0
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch119 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.0/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.0/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.0/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.0/v1_preference_topk.png
+    [RUN] epoch119 / layer2.0 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch119 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(26.31708083820857), np.float64(10.111357322312612), np.float64(27.9239284062127), np.float64(9.330552595057544), np.float64(26.31708083820857)], 'card_ind': np.float64(0.8055809008262984)}
+    [RUN] epoch119 / layer2.1 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:01<00:24,  1.31s/it]batch:  10%|█         | 2/20 [00:01<00:12,  1.46it/s]batch:  15%|█▌        | 3/20 [00:01<00:07,  2.20it/s]batch:  20%|██        | 4/20 [00:01<00:05,  2.96it/s]batch:  25%|██▌       | 5/20 [00:02<00:04,  3.70it/s]batch:  30%|███       | 6/20 [00:02<00:03,  4.50it/s]batch:  35%|███▌      | 7/20 [00:02<00:02,  4.66it/s]batch:  40%|████      | 8/20 [00:02<00:02,  5.08it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  4.77it/s]batch:  50%|█████     | 10/20 [00:03<00:02,  4.65it/s]batch:  55%|█████▌    | 11/20 [00:03<00:01,  5.15it/s]batch:  60%|██████    | 12/20 [00:03<00:01,  5.08it/s]batch:  65%|██████▌   | 13/20 [00:03<00:01,  4.89it/s]batch:  70%|███████   | 14/20 [00:03<00:01,  4.95it/s]batch:  75%|███████▌  | 15/20 [00:03<00:00,  5.21it/s]batch:  80%|████████  | 16/20 [00:04<00:00,  5.47it/s]batch:  85%|████████▌ | 17/20 [00:04<00:00,  6.28it/s]batch:  90%|█████████ | 18/20 [00:04<00:00,  6.17it/s]batch:  95%|█████████▌| 19/20 [00:04<00:00,  4.89it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.72it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.03it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.1', 'selectivity_threshold': np.float64(0.6919425097664711), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(1.4548204044061863), np.float64(4.156340720810026), np.float64(8.899616633455052), np.float64(10.230525687581554), np.float64(13.754918521965184), np.float64(12.701672044587855), np.float64(14.718392490466412), np.float64(18.36290347052933), np.float64(15.7208100261984)], 'per_selective': np.float64(45.961216517857146)}
+    [RUN] epoch119 / layer2.1 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch119.yaml and layer=layer2.1
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch119 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.1/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.1/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.1/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.1/v1_preference_topk.png
+    [RUN] epoch119 / layer2.1 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch119 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(28.746262744845392), np.float64(11.126939018017566), np.float64(21.71747902006963), np.float64(9.663056472222022), np.float64(28.746262744845392)], 'card_ind': np.float64(0.7921000450976041)}
+    [RUN] epoch119 / layer2.2 / v1_circular_variance
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:00<00:16,  1.16it/s]batch:  15%|█▌        | 3/20 [00:01<00:04,  3.61it/s]batch:  20%|██        | 4/20 [00:01<00:03,  4.36it/s]batch:  25%|██▌       | 5/20 [00:01<00:03,  4.64it/s]batch:  30%|███       | 6/20 [00:01<00:03,  4.61it/s]batch:  35%|███▌      | 7/20 [00:01<00:02,  4.93it/s]batch:  45%|████▌     | 9/20 [00:02<00:02,  5.48it/s]batch:  50%|█████     | 10/20 [00:02<00:01,  5.05it/s]batch:  55%|█████▌    | 11/20 [00:02<00:01,  4.91it/s]batch:  60%|██████    | 12/20 [00:02<00:01,  4.72it/s]batch:  65%|██████▌   | 13/20 [00:02<00:01,  4.96it/s]batch:  70%|███████   | 14/20 [00:03<00:01,  5.27it/s]batch:  75%|███████▌  | 15/20 [00:03<00:00,  5.91it/s]batch:  80%|████████  | 16/20 [00:03<00:00,  6.15it/s]batch:  85%|████████▌ | 17/20 [00:03<00:00,  5.69it/s]batch:  90%|█████████ | 18/20 [00:03<00:00,  5.41it/s]batch:  95%|█████████▌| 19/20 [00:03<00:00,  5.25it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  5.33it/s]batch: 100%|██████████| 20/20 [00:04<00:00,  4.72it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.2', 'selectivity_threshold': np.float64(0.7196287223770159), 'cv': [np.float64(0.24444444444444446), np.float64(0.3333333333333333), np.float64(0.4222222222222222), np.float64(0.5111111111111111), np.float64(0.6000000000000001), np.float64(0.6888888888888889), np.float64(0.7777777777777777), np.float64(0.8666666666666667), np.float64(0.9555555555555555)], 'per_units': [np.float64(2.841136353280104), np.float64(4.522578717931841), np.float64(6.923228814889448), np.float64(7.141446718883697), np.float64(8.999083586064433), np.float64(11.540486762628538), np.float64(16.144580753282128), np.float64(21.93494979975596), np.float64(19.95250849328385)], 'per_selective': np.float64(40.602329799107146)}
+    [RUN] epoch119 / layer2.2 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_checkpoints/epoch119.yaml and layer=layer2.2
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch119 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.2/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.2/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.2/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/epoch119_analysis/layer2.2/v1_preference_topk.png
+    [RUN] epoch119 / layer2.2 / v1_preferred_orientations
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/conda_envs/seojinl/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001_epoch119 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [np.float64(27.033836603310853), np.float64(10.627347103004292), np.float64(23.837465511955855), np.float64(11.467514178418147), np.float64(27.033836603310853)], 'card_ind': np.float64(0.7790513871857756)}
+
+======================================================================
+All analyses complete. Collecting smoothness values...
+======================================================================
+  [OK] epoch009 / layer2.0: {'angles': np.float64(0.5588064722199333), 'sfs': np.float64(0.1761731217434919), 'colors': np.float64(0.19736216833040454)}
+  [OK] epoch009 / layer2.1: {'angles': np.float64(0.5475688629661203), 'sfs': np.float64(0.41547187317111406), 'colors': np.float64(0.28989633506945234)}
+  [OK] epoch009 / layer2.2: {'angles': np.float64(0.6138485838954448), 'sfs': np.float64(0.4591730821086041), 'colors': np.float64(0.25757682064626397)}
+  [OK] epoch019 / layer2.0: {'angles': np.float64(0.5279883993582366), 'sfs': np.float64(0.12026138266720983), 'colors': np.float64(0.28636581271260997)}
+  [OK] epoch019 / layer2.1: {'angles': np.float64(0.4987424916407698), 'sfs': np.float64(0.3025259295057712), 'colors': np.float64(0.286346158128464)}
+  [OK] epoch019 / layer2.2: {'angles': np.float64(0.3890805496878483), 'sfs': np.float64(0.3066989281506134), 'colors': np.float64(0.24714809019730807)}
+  [OK] epoch029 / layer2.0: {'angles': np.float64(0.5161847445821943), 'sfs': np.float64(0.16202793148775424), 'colors': np.float64(0.2637626264711753)}
+  [OK] epoch029 / layer2.1: {'angles': np.float64(0.5123864024076974), 'sfs': np.float64(0.29273884906509384), 'colors': np.float64(0.2815189150516879)}
+  [OK] epoch029 / layer2.2: {'angles': np.float64(0.40533345048113045), 'sfs': np.float64(0.25857999464632264), 'colors': np.float64(0.2628479910631828)}
+  [OK] epoch039 / layer2.0: {'angles': np.float64(0.5021798782724354), 'sfs': np.float64(0.11888688580943114), 'colors': np.float64(0.21964724341419095)}
+  [OK] epoch039 / layer2.1: {'angles': np.float64(0.4591720599429938), 'sfs': np.float64(0.26467060711456514), 'colors': np.float64(0.22595481577604323)}
+  [OK] epoch039 / layer2.2: {'angles': np.float64(0.41713312300338246), 'sfs': np.float64(0.20983086824081987), 'colors': np.float64(0.18437735762110793)}
+  [OK] epoch049 / layer2.0: {'angles': np.float64(0.48969795644783237), 'sfs': np.float64(0.10548467449117258), 'colors': np.float64(0.24733094552564472)}
+  [OK] epoch049 / layer2.1: {'angles': np.float64(0.44980021840091844), 'sfs': np.float64(0.24851008089715373), 'colors': np.float64(0.25015174997309664)}
+  [OK] epoch049 / layer2.2: {'angles': np.float64(0.3175913579813746), 'sfs': np.float64(0.21578354584281287), 'colors': np.float64(0.19427273391632033)}
+  [OK] epoch059 / layer2.0: {'angles': np.float64(0.4965083787556684), 'sfs': np.float64(0.10468802445320347), 'colors': np.float64(0.23749895786379138)}
+  [OK] epoch059 / layer2.1: {'angles': np.float64(0.4709909111825034), 'sfs': np.float64(0.28199045547861007), 'colors': np.float64(0.22023194717540964)}
+  [OK] epoch059 / layer2.2: {'angles': np.float64(0.34517278139034835), 'sfs': np.float64(0.25163947245494694), 'colors': np.float64(0.19633256835910115)}
+  [OK] epoch069 / layer2.0: {'angles': np.float64(0.4738028568504147), 'sfs': np.float64(0.13653393822993237), 'colors': np.float64(0.2728534466923735)}
+  [OK] epoch069 / layer2.1: {'angles': np.float64(0.43763406075526), 'sfs': np.float64(0.23667798979222932), 'colors': np.float64(0.3142034192752587)}
+  [OK] epoch069 / layer2.2: {'angles': np.float64(0.3237240175296152), 'sfs': np.float64(0.238061468005432), 'colors': np.float64(0.18533781625040127)}
+  [OK] epoch079 / layer2.0: {'angles': np.float64(0.49030856250895505), 'sfs': np.float64(0.11568696754560515), 'colors': np.float64(0.2752999914012712)}
+  [OK] epoch079 / layer2.1: {'angles': np.float64(0.47900863017200096), 'sfs': np.float64(0.22385167195156946), 'colors': np.float64(0.2889708121139298)}
+  [OK] epoch079 / layer2.2: {'angles': np.float64(0.316132409678603), 'sfs': np.float64(0.2931440779378774), 'colors': np.float64(0.2353685461465969)}
+  [OK] epoch089 / layer2.0: {'angles': np.float64(0.5071054175155922), 'sfs': np.float64(0.1560921754910645), 'colors': np.float64(0.27193420944920565)}
+  [OK] epoch089 / layer2.1: {'angles': np.float64(0.4387118073912701), 'sfs': np.float64(0.22800679463318713), 'colors': np.float64(0.31938833000919786)}
+  [OK] epoch089 / layer2.2: {'angles': np.float64(0.32216059913746337), 'sfs': np.float64(0.2708153043000686), 'colors': np.float64(0.25293745907071885)}
+  [OK] epoch099 / layer2.0: {'angles': np.float64(0.5070475409272374), 'sfs': np.float64(0.15855617970866764), 'colors': np.float64(0.27210472210012604)}
+  [OK] epoch099 / layer2.1: {'angles': np.float64(0.44228760906194786), 'sfs': np.float64(0.22148237749561583), 'colors': np.float64(0.2881903039469232)}
+  [OK] epoch099 / layer2.2: {'angles': np.float64(0.3267934414056476), 'sfs': np.float64(0.21669521326011515), 'colors': np.float64(0.23749142901330472)}
+  [OK] epoch109 / layer2.0: {'angles': np.float64(0.5072336629281603), 'sfs': np.float64(0.12799439039734264), 'colors': np.float64(0.29093302161556867)}
+  [OK] epoch109 / layer2.1: {'angles': np.float64(0.43112362925286013), 'sfs': np.float64(0.21456458003699383), 'colors': np.float64(0.3591300467218338)}
+  [OK] epoch109 / layer2.2: {'angles': np.float64(0.3252531272360669), 'sfs': np.float64(0.24714671831463883), 'colors': np.float64(0.2750302269544739)}
+  [OK] epoch119 / layer2.0: {'angles': np.float64(0.4721652859128402), 'sfs': np.float64(0.11745545949303507), 'colors': np.float64(0.24363720869777866)}
+  [OK] epoch119 / layer2.1: {'angles': np.float64(0.42460194455982575), 'sfs': np.float64(0.22144652715002885), 'colors': np.float64(0.32840083137065434)}
+  [OK] epoch119 / layer2.2: {'angles': np.float64(0.28348640193471913), 'sfs': np.float64(0.25064263150078586), 'colors': np.float64(0.2715051440533639)}
+
+Saved smoothness data to: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lr001/smoothness_across_epochs.npz
+Keys: ['layer2.0__angles__epochs', 'layer2.0__angles__smoothness', 'layer2.0__sfs__epochs', 'layer2.0__sfs__smoothness', 'layer2.0__colors__epochs', 'layer2.0__colors__smoothness', 'layer2.1__angles__epochs', 'layer2.1__angles__smoothness', 'layer2.1__sfs__epochs', 'layer2.1__sfs__smoothness', 'layer2.1__colors__epochs', 'layer2.1__colors__smoothness', 'layer2.2__angles__epochs', 'layer2.2__angles__smoothness', 'layer2.2__sfs__epochs', 'layer2.2__sfs__smoothness', 'layer2.2__colors__epochs', 'layer2.2__colors__smoothness']
+
+Done.

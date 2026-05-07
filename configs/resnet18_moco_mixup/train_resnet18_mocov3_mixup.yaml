@@ -1,0 +1,39 @@
+name: resnet18_mocov3_mixup
+output_dir: checkpoints/resnet18_mocov3_mixup
+wandb: False
+
+dist_url: tcp://127.0.0.1:29531
+dist_backend: nccl
+world_size: 1
+rank: 0
+multiprocessing_distributed: True
+
+spatial_loss:
+  name: 2d_spatial_correlation
+  spatial_weight:
+    layer1.0: 0.0
+    layer1.1: 0.0
+    layer2.0: 0.0
+    layer2.1: 0.0
+    layer3.0: 0.0
+    layer3.1: 0.0
+    layer4.0: 0.0
+    layer4.1: 0.0
+  position_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet18_simclr_mixup/positions
+
+swapopt:
+  num_steps: 100000000
+  steps_per_neighborhood: 500
+
+variant:
+  name: mocov3_resnet
+  architecture: resnet18
+  setup:
+    train: ../moco-v3/main_moco.py
+    model: ../moco-v3/main_moco.py
+    config: ""
+    eval: ../moco-v3/main_lincls.py
+  params:
+    arch: resnet18
+    dataset_path: /data/seojinl/mixup_1_3M_384_v2
+    resume_path: checkpoints/resnet18_mocov3_mixup/checkpoint_0057.pth.tar

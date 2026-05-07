@@ -1,0 +1,32 @@
+name: resnet50_mocov2_cappell_swappedon_cappell_swapseed0
+output_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_cappell_swappedon_cappell_swapseed0
+wandb: False
+
+spatial_loss:
+  name: 2d_spatial_correlation
+  spatial_weight:
+    layer2.0: 0.0
+    layer2.1: 0.0
+    layer2.2: 0.0
+    layer4.0: 0.0
+    layer4.1: 0.0
+    layer4.2: 0.0
+  position_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_randinit_taskonly_CappellRetWave/swappedon_cappell_1000_swapseed0
+
+swapopt:
+  num_steps: 100000000
+  steps_per_neighborhood: 500
+
+variant:
+  name: mocov2_resnet
+  architecture: resnet50
+  setup:
+    train: /ccn2/u/seojinl/spacetorchv2/moco-v2/main_moco.py
+    model: /ccn2/u/seojinl/spacetorchv2/moco-v2/main_moco.py
+    eval_model: ""
+    config: ""
+    eval: /ccn2/u/seojinl/spacetorchv2/moco-v2/main_lincls.py
+  params:
+    config: ""
+    pretrained_weights: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_randinit_taskonly_CappellRetWave/checkpoint_0199.pth
+    dataset_path: /data/ynshah/imagenet/

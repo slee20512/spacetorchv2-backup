@@ -81,16 +81,21 @@ def get_pinwheel_density(tissue: TissueMap):
         pindet = PinwheelDetector(tissue, width=1.5, stride=0.45, verbose=False)
 
         pos, neg = pindet.count_pinwheels()
+
         total = pos + neg
-
         edge_size = np.ptp(tissue._positions)
+        print("edge_size:", edge_size)
         num_hcol = edge_size / column_spacing_in_mm
-
+        print("num_hcol:", num_hcol)
+        print("px_per_mm: ", px_per_mm)
+        
         res = {
             "column_spacing_in_pixels": column_spacing_in_pixels,
             "column_spacing_in_mm": column_spacing_in_mm,
             "pinwheel_density": total / (num_hcol**2),
         }
+        print("Column spacing in pixels:", column_spacing_in_pixels)
+        print("Column spacing in mm:", column_spacing_in_mm)
 
     except Exception as e:
         print(f"Error computing pinwheel density: {e}")
@@ -118,9 +123,9 @@ def main():
     save_dir = Path(cfg.output_dir) / args.layer
     save_dir.mkdir(parents=True, exist_ok=True)
 
-    if (save_dir / "pinwheel_density.npz").exists():
-        print(f"Found existing results in {save_dir}, skipping...")
-        return
+    # if (save_dir / "pinwheel_density.npz").exists():
+    #     print(f"Found existing results in {save_dir}, skipping...")
+    #     return
 
     v1_tissue = get_sine_tissue(
         cfg.name,

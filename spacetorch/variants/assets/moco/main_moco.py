@@ -11,6 +11,7 @@ import shutil
 import time
 import warnings
 from functools import partial
+import wandb
 
 import torch
 import torch.nn as nn
@@ -28,8 +29,11 @@ from torch.utils.tensorboard import SummaryWriter
 
 import spacetorch.variants.assets.moco.builder as builder
 import spacetorch.variants.assets.moco.loader as loader
-import spacetorch.variants.assets.moco.optimizer as optimizer
+# import spacetorch.variants.assets.moco.optimizer as optimizer
+import spacetorch.variants.assets.moco.optimizer as moco_optim
 import spacetorch.variants.assets.moco.vits as vits
+from pathlib import Path
+import os
 
 
 torchvision_model_names = sorted(name for name in torchvision_models.__dict__
@@ -111,6 +115,11 @@ parser.add_argument('--warmup-epochs', default=10, type=int, metavar='N',
                     help='number of warmup epochs')
 parser.add_argument('--crop-min', default=0.08, type=float,
                     help='minimum scale for random cropping (default: 0.08)')
+parser.add_argument(
+    "--wandb",
+    action="store_true",
+    help="Enable Weights & Biases logging"
+)
 
 
 def main():
@@ -147,8 +156,47 @@ def main():
         # Simply call main_worker function
         main_worker(args.gpu, ngpus_per_node, args)
 
+# ============================================================
+# SpaceTorch entrypoint (NEW)
+# ============================================================
 
-def main_worker(gpu, ngpus_per_node, args):
+def spacetorch_main(cfg, SpatialWrapper, spacetorch_args, positions, layernames):
+    """
+    Entry point for SpaceTorch training.
+    """
+    cfg.distributed = True
+    cfg.multiprocessing_distributed = True
+
+    ngpus_per_node = torch.cuda.device_count()
+    cfg.world_size = ngpus_per_node
+    cfg.rank = 0
+    cfg.output_dir = str(cfg.output_dir)
+    cfg.dist_url = getattr(cfg, "dist_url", None) or "tcp://127.0.0.1:29531"
+    cfg.dist_url = "tcp://127.0.0.1:29531"
+
+    cfg.dist_backend = getattr(cfg, "dist_backend", "nccl")
+    print("[DEBUG spacetorch_main] dist_url =", cfg.dist_url)
+    # # ---- ADD THIS ----
+    # if not getattr(cfg, "dist_url", None):
+    #     cfg.dist_url = "tcp://127.0.0.1:29500"
+    # if not getattr(cfg, "dist_backend", None):
+    #     cfg.dist_backend = "nccl"
+    # # ------------------
+
+
+    mp.spawn(
+        main_worker,
+        nprocs=ngpus_per_node,
+        args=(ngpus_per_node, cfg, SpatialWrapper, spacetorch_args, positions, layernames),
+    )
+
+
+# def main_worker(gpu, ngpus_per_node, args):
+def main_worker(gpu, ngpus_per_node, args,
+                SpatialWrapper=None,
+                spacetorch_args=None,
+                positions=None,
+                layernames=None):
     args.gpu = gpu
 
     # suppress printing if not first GPU on each node
@@ -159,6 +207,15 @@ def main_worker(gpu, ngpus_per_node, args):
 
     if args.gpu is not None:
         print("Use GPU: {} for training".format(args.gpu))
+    # ---- ensure output_dir is available (SpaceTorch → MoCo bridge) ----
+    assert hasattr(args, "output_dir"), "output_dir missing in MoCo worker"
+    args.output_dir = str(args.output_dir)
+    os.makedirs(args.output_dir, exist_ok=True)
+
+
+    args.output_dir = str(args.output_dir)
+    os.makedirs(args.output_dir, exist_ok=True)
+    # ------------------------------------------------------------------
 
     if args.distributed:
         if args.dist_url == "env://" and args.rank == -1:
@@ -167,23 +224,79 @@ def main_worker(gpu, ngpus_per_node, args):
             # For multiprocessing distributed training, rank needs to be the
             # global rank among all the processes
             args.rank = args.rank * ngpus_per_node + gpu
-        dist.init_process_group(backend=args.dist_backend, init_method=args.dist_url,
-                                world_size=args.world_size, rank=args.rank)
+        # dist.init_process_group(backend=args.dist_backend, init_method=args.dist_url,
+        #                         world_size=args.world_size, rank=args.rank)
+        dist.init_process_group(
+            backend=args.dist_backend,
+            init_method=args.dist_url,
+            world_size=args.world_size,
+            rank=args.rank,
+        )
+        torch.cuda.set_device(args.gpu)
+        dist.barrier()
+
+
         torch.distributed.barrier()
+    
+    # =========================
+    # W&B INIT (rank 0 only)
+    # =========================
+    use_wandb = (args.rank == 0) and getattr(args, "wandb", False)
+
+    if use_wandb:
+        wandb.init(
+            project="spacetorch-moco",
+            name=f"{args.arch}_mocov3",
+            config=vars(args) if hasattr(args, "__dict__") else None,
+        )
+
+
     # create model
+    # print("=> creating model '{}'".format(args.arch))
+    # if args.arch.startswith('vit'):
+    #     model = builder.MoCo_ViT(
+    #         partial(vits.__dict__[args.arch], stop_grad_conv1=args.stop_grad_conv1),
+    #         args.moco_dim, args.moco_mlp_dim, args.moco_t)
+    # else:
+    #     model = builder.MoCo_ResNet(
+    #         partial(torchvision_models.__dict__[args.arch], zero_init_residual=True), 
+    #         args.moco_dim, args.moco_mlp_dim, args.moco_t)
     print("=> creating model '{}'".format(args.arch))
+
     if args.arch.startswith('vit'):
-        model = builder.MoCo_ViT(
+        base_model = builder.MoCo_ViT(
             partial(vits.__dict__[args.arch], stop_grad_conv1=args.stop_grad_conv1),
             args.moco_dim, args.moco_mlp_dim, args.moco_t)
     else:
-        model = builder.MoCo_ResNet(
-            partial(torchvision_models.__dict__[args.arch], zero_init_residual=True), 
+        base_model = builder.MoCo_ResNet(
+            partial(torchvision_models.__dict__[args.arch], zero_init_residual=True),
             args.moco_dim, args.moco_mlp_dim, args.moco_t)
 
-    # infer learning rate before changing batch size
-    args.lr = args.lr * args.batch_size / 256
+    # ---- SpaceTorch wrapper ----
+    if SpatialWrapper is not None:
+        model = SpatialWrapper(
+            base_model,
+            spacetorch_args,
+            positions,
+            layernames
+        )
+    else:
+        model = base_model
 
+
+    # infer learning rate before changing batch size
+    # args.lr = args.lr * args.batch_size / 256
+    if not args.resume:
+        # args.lr = args.lr * args.batch_size / 256
+        pass
+    else:
+        print(f"[RESUME] Keeping LR from checkpoint, base lr = {args.lr}")
+    if args.rank == 0:
+        print(
+            f"[LR CHECK] base_lr={args.lr:.4f}, "
+            f"global_batch={args.batch_size * args.world_size}, "
+            f"per_gpu_batch={args.batch_size}"
+        )
     if not torch.cuda.is_available():
         print('using CPU, this will be slow')
     elif args.distributed:
@@ -199,6 +312,13 @@ def main_worker(gpu, ngpus_per_node, args):
             # DistributedDataParallel, we need to divide the batch size
             # ourselves based on the total number of GPUs we have
             args.batch_size = int(args.batch_size / args.world_size)
+            if args.rank == 0:
+                print(
+                    f"[LR CHECK] base_lr={args.lr:.4f}, "
+                    f"global_batch={args.batch_size * args.world_size}, "
+                    f"per_gpu_batch={args.batch_size}"
+                )
+
             args.workers = int((args.workers + ngpus_per_node - 1) / ngpus_per_node)
             model = torch.nn.parallel.DistributedDataParallel(model, device_ids=[args.gpu])
         else:
@@ -216,13 +336,30 @@ def main_worker(gpu, ngpus_per_node, args):
         raise NotImplementedError("Only DistributedDataParallel is supported.")
     print(model) # print model after SyncBatchNorm
 
+    # if args.optimizer == 'lars':
+    #     optimizer = optimizer.LARS(model.parameters(), args.lr,
+    #                                     weight_decay=args.weight_decay,
+    #                                     momentum=args.momentum)
+    # elif args.optimizer == 'adamw':
+    #     optimizer = torch.optim.AdamW(model.parameters(), args.lr,
+    #                             weight_decay=args.weight_decay)
     if args.optimizer == 'lars':
-        optimizer = optimizer.LARS(model.parameters(), args.lr,
-                                        weight_decay=args.weight_decay,
-                                        momentum=args.momentum)
+        optim = moco_optim.LARS(
+            model.parameters(),
+            args.lr,
+            weight_decay=args.weight_decay,
+            momentum=args.momentum
+        )
     elif args.optimizer == 'adamw':
-        optimizer = torch.optim.AdamW(model.parameters(), args.lr,
-                                weight_decay=args.weight_decay)
+        optim = torch.optim.AdamW(
+            model.parameters(),
+            args.lr,
+            weight_decay=args.weight_decay
+        )
+    else:
+        raise ValueError(f"Unknown optimizer: {args.optimizer}")
+
+
         
     scaler = torch.cuda.amp.GradScaler()
     summary_writer = SummaryWriter() if args.rank == 0 else None
@@ -239,9 +376,8 @@ def main_worker(gpu, ngpus_per_node, args):
                 checkpoint = torch.load(args.resume, map_location=loc)
             args.start_epoch = checkpoint['epoch']
             model.load_state_dict(checkpoint['state_dict'])
-            optimizer.load_state_dict(checkpoint['optimizer'])
-            scaler.load_state_dict(checkpoint['scaler'])
-            print("=> loaded checkpoint '{}' (epoch {})"
+            # skip optimizer/scaler state — code may have changed since checkpoint
+            print("=> loaded checkpoint '{}' (epoch {}, weights only)"
                   .format(args.resume, checkpoint['epoch']))
         else:
             print("=> no checkpoint found at '{}'".format(args.resume))
@@ -298,43 +434,48 @@ def main_worker(gpu, ngpus_per_node, args):
             train_sampler.set_epoch(epoch)
 
         # train for one epoch
-        train(train_loader, model, optimizer, scaler, summary_writer, epoch, args)
+        train(train_loader, model, optim, scaler, summary_writer, epoch, args)
 
         if not args.multiprocessing_distributed or (args.multiprocessing_distributed
                 and args.rank == 0): # only the first GPU saves checkpoint
+            ckpt_path = Path(args.output_dir) / f"checkpoint_{epoch:04d}.pth.tar"
+
             save_checkpoint({
                 'epoch': epoch + 1,
                 'arch': args.arch,
                 'state_dict': model.state_dict(),
-                'optimizer' : optimizer.state_dict(),
+                'optimizer' : optim.state_dict(),
                 'scaler': scaler.state_dict(),
-            }, is_best=False, filename='checkpoint_%04d.pth.tar' % epoch)
+            }, is_best=False, filename=str(ckpt_path))
 
     if args.rank == 0:
         summary_writer.close()
 
-def train(train_loader, model, optimizer, scaler, summary_writer, epoch, args):
+def train(train_loader, model, optim, scaler, summary_writer, epoch, args):
     batch_time = AverageMeter('Time', ':6.3f')
     data_time = AverageMeter('Data', ':6.3f')
     learning_rates = AverageMeter('LR', ':.4e')
     losses = AverageMeter('Loss', ':.4e')
+    spatial_losses = AverageMeter('SpatialLoss', ':.4e')  # ADD: track spatial loss
+    task_losses = AverageMeter('TaskLoss', ':.4e')        # ADD: track task loss
     progress = ProgressMeter(
         len(train_loader),
-        [batch_time, data_time, learning_rates, losses],
+        [batch_time, data_time, learning_rates, losses, task_losses, spatial_losses],
         prefix="Epoch: [{}]".format(epoch))
 
-    # switch to train mode
     model.train()
 
     end = time.time()
     iters_per_epoch = len(train_loader)
     moco_m = args.moco_m
+
     for i, (images, _) in enumerate(train_loader):
-        # measure data loading time
         data_time.update(time.time() - end)
 
-        # adjust learning rate and momentum coefficient per iteration
-        lr = adjust_learning_rate(optimizer, epoch + i / iters_per_epoch, args)
+        if args.rank == 0 and i == 0:
+            print(f"[OPTIM CHECK] epoch={epoch}, optimizer_lr={optim.param_groups[0]['lr']:.6f}")
+
+        lr = adjust_learning_rate(optim, epoch + i / iters_per_epoch, args)
         learning_rates.update(lr)
         if args.moco_m_cos:
             moco_m = adjust_moco_momentum(epoch + i / iters_per_epoch, args)
@@ -343,22 +484,51 @@ def train(train_loader, model, optimizer, scaler, summary_writer, epoch, args):
             images[0] = images[0].cuda(args.gpu, non_blocking=True)
             images[1] = images[1].cuda(args.gpu, non_blocking=True)
 
-        # compute output
+        # FIX 1: compute ALL losses inside autocast together
         with torch.cuda.amp.autocast(True):
             loss, spatial_outputs = model(images[0], images[1], moco_m)
+            joint_loss = model.module.get_joint_loss((loss, spatial_outputs))  # ← moved inside
 
-        losses.update(loss.item(), images[0].size(0))
+        joint_loss_val = joint_loss.item()
+        if math.isnan(joint_loss_val) or math.isinf(joint_loss_val):
+            print(f"[rank {args.rank}] NaN/Inf loss at epoch {epoch} iter {i}, skipping batch")
+            optim.zero_grad()
+            scaler.update()  # reduce scale factor so next batch doesn't overflow
+            continue
+
+        # FIX 2: log joint_loss, not just task loss
+        losses.update(joint_loss_val, images[0].size(0))
+        task_losses.update(loss.item(), images[0].size(0))
+        if torch.is_tensor(spatial_outputs):
+            spatial_losses.update(spatial_outputs.item(), images[0].size(0))
+
+        global_step = epoch * iters_per_epoch + i
+
         if args.rank == 0:
-            summary_writer.add_scalar("loss", loss.item(), epoch * iters_per_epoch + i)
+            summary_writer.add_scalar("loss/joint", joint_loss_val, global_step)
+            summary_writer.add_scalar("loss/task", loss.item(), global_step)
+            if torch.is_tensor(spatial_outputs):
+                summary_writer.add_scalar("loss/spatial", spatial_outputs.item(), global_step)
 
-        # compute gradient and do SGD step
-        optimizer.zero_grad()
-        joint_loss = model.module.get_joint_loss((loss, spatial_outputs))
+        # FIX 3: log all three losses to W&B
+        if args.rank == 0 and getattr(args, "wandb", False):
+            log_dict = {
+                "train/task_loss": loss.item(),
+                "train/joint_loss": joint_loss_val,
+                "train/lr": optim.param_groups[0]["lr"],
+            }
+            if torch.is_tensor(spatial_outputs):
+                log_dict["train/spatial_loss"] = spatial_outputs.item()
+            wandb.log(log_dict, step=global_step)
+
+        # FIX 4: zero_grad → backward → step (clean order)
+        optim.zero_grad()
         scaler.scale(joint_loss).backward()
-        scaler.step(optimizer)
+        scaler.unscale_(optim)
+        torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+        scaler.step(optim)
         scaler.update()
 
-        # measure elapsed time
         batch_time.update(time.time() - end)
         end = time.time()
 

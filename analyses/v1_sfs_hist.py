@@ -72,7 +72,10 @@ def main():
     values, counts = zip(*data)
     print(values, counts)
 
-    bar_colors = [color_map[tuple(v)] for v in values]
+    # bar_colors = [color_map[tuple(v)] for v in values]
+    bar_colors = list(values)
+
+    plt.bar(range(len(values)), counts, color=bar_colors)
 
     sns.barplot(x=values, y=counts, palette=bar_colors)
     plt.ylabel("")

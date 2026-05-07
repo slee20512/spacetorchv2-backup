@@ -88,8 +88,8 @@ def main():
         layer=args.layer,
         output_dir=save_dir,
         smooth_orientation_tuning_curves=False,
-        is_swinv2=is_swinv2
-        # skip_cache=True,
+        is_swinv2=is_swinv2,
+        skip_cache=True,
     )
 
     fig, axs = plt.subplots(ncols=1, nrows=3, figsize=(1, 3))

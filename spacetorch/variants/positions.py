@@ -47,6 +47,28 @@ BRAIN_MAPPING = {
         "layer4.0": "VTC",
         "layer4.1": "VTC",
     },
+    "resnet50": {
+        "layer1.0": "retina",
+        "layer1.1": "retina",
+        "layer1.2": "retina",
+
+        "layer2.0": "V1",
+        "layer2.1": "V1",
+        "layer2.2": "V1",
+        "layer2.3": "V1",
+
+        "layer3.0": "V2",
+        "layer3.1": "V2",
+        "layer3.2": "V4",
+        "layer3.3": "V4",
+        "layer3.4": "V4",
+        "layer3.5": "V4",
+
+        "layer4.0": "VTC",
+        "layer4.1": "VTC",
+        "layer4.2": "VTC",
+    },
+
     "vitb14": {
         "blocks.0": "retina",
         "blocks.1": "V1",
@@ -299,8 +321,12 @@ class NetworkPositions:
     def load_from_dir(cls, load_dir: Path):
         load_dir = Path(load_dir)
         assert load_dir.is_dir(), load_dir
-        layer_files = list(load_dir.glob("*.pkl")) + list(load_dir.glob("*.npz"))
-
+        # layer_files = list(load_dir.glob("*.pkl")) + list(load_dir.glob("*.npz"))
+        layer_files = [
+            f for f in load_dir.glob("*")
+            if f.suffix in [".pkl", ".npz"]
+            and "swapopt_ckpt" not in f.name
+        ]
         d = {}
         for layer_file in layer_files:
             layer_name = layer_file.stem

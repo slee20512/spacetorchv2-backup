@@ -1,0 +1,28 @@
+name: resnet18_simclr_CappellRetWave
+output_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet18_simclr_CappellRetWave_20260408
+wandb: false
+
+spatial_loss:
+  name: 2d_spatial_correlation
+  spatial_weight:
+    layer1.0: 0.0
+    layer1.1: 0.0
+    layer2.0: 0.0
+    layer2.1: 0.0
+    layer3.0: 0.0
+    layer3.1: 0.0
+    layer4.0: 0.0
+    layer4.1: 0.0
+  position_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet18_simclr_CappellRetWave_20260408/positions
+
+swapopt:
+  num_steps: 0
+  steps_per_neighborhood: 500
+
+variant:
+  name: simclr
+  architecture: resnet18
+  params:
+    config: simclr_resnet18
+    pretrained_weights: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet18_simclr_CappellRetWave_20260408/checkpoints/model_final_checkpoint_phase199.torch
+    dataset_path: /ccn2/u/seojinl/cappell_1000

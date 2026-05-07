@@ -4,7 +4,10 @@ import json
 import sys
 import math
 import torch
-import wandb
+try:
+    import wandb
+except ImportError:
+    wandb = None
 import importlib.util
 import numpy as np
 import torch.distributed as dist
@@ -37,7 +40,7 @@ class SwinMoBY(BaseArch):
     def set_cfg(self, args):
         variant_args = argparse.Namespace(**{
             "cfg": args.variant.params.config,
-            "batch_size": 128,
+            "batch_size": getattr(args.variant.params, "batch_size", 128),
             "opts": [],
             "data_path": args.variant.params.dataset_path,
             "zip": False,
@@ -55,6 +58,11 @@ class SwinMoBY(BaseArch):
             "local_rank": -1,
         })
         variant_cfg = get_config(variant_args)
+        epochs = getattr(args.variant.params, 'epochs', None)
+        if epochs:
+            variant_cfg.defrost()
+            variant_cfg.TRAIN.EPOCHS = int(epochs)
+            variant_cfg.freeze()
         self.cfg = variant_cfg
 
     def set_eval_cfg(self, args):
@@ -211,6 +219,7 @@ class SpatialSwinMoBY(torch.nn.Module):
             joint_loss = loss_accumulator
 
             spatial_losses = {}
+            weighted_spatial_losses = {}
             for layername, layer_output in spatial_outputs.items():
                 features, pos = layer_output
 
@@ -224,27 +233,46 @@ class SpatialSwinMoBY(torch.nn.Module):
                     dist.all_reduce(spatial_losses[layername])
                 spatial_losses[layername] = spatial_losses[layername] / dist.get_world_size()
 
-                joint_loss += self.args.spatial_loss.spatial_weight[layername] * spatial_losses[layername]
+                w = self.args.spatial_loss.spatial_weight[layername]
+                weighted_spatial_losses[layername] = w * spatial_losses[layername]
+                joint_loss += weighted_spatial_losses[layername]
 
             if self.iteration_counter % 100 == 0:
                 if is_master_process():
-                    serializable_spatial_losses = convert_to_serializable(spatial_losses)
-                    print(json.dumps(serializable_spatial_losses))
+                    total_spatial_loss = sum(spatial_losses.values())
+                    total_weighted_spatial_loss = sum(weighted_spatial_losses.values())
+                    log_data = {
+                        "task_loss": convert_to_serializable(task_loss),
+                        "joint_loss": convert_to_serializable(joint_loss),
+                        "total_spatial_loss": convert_to_serializable(total_spatial_loss),
+                        "total_weighted_spatial_loss": convert_to_serializable(total_weighted_spatial_loss),
+                        "spatial_loss": convert_to_serializable(spatial_losses),
+                        "weighted_spatial_loss": convert_to_serializable(weighted_spatial_losses),
+                        "iter": self.iteration_counter,
+                    }
+                    print(
+                        f"[iter {self.iteration_counter}] "
+                        f"task_loss: {convert_to_serializable(task_loss):.4f}  "
+                        f"spatial_loss (unweighted): {convert_to_serializable(total_spatial_loss):.4f}  "
+                        f"spatial_loss (weighted): {convert_to_serializable(total_weighted_spatial_loss):.4f}  "
+                        f"total_loss: {convert_to_serializable(joint_loss):.4f}"
+                    )
+                    print(json.dumps(log_data))
                     save_spatial_losses_path = Path(self.args.output_dir) / "spatial_losses.json"
                     with open(save_spatial_losses_path, 'a') as f:
-                        f.write(json.dumps(serializable_spatial_losses) + "\n")
+                        f.write(json.dumps(log_data) + "\n")
 
                     if self.args.wandb:
                         wandb.define_metric("iter")
-                        log_data = {
+                        wandb.log({
                             "task_loss": task_loss,
                             "joint_loss": joint_loss,
-                            "spatial_loss": {
-                                **spatial_losses
-                            },
-                            "iter": self.iteration_counter
-                        }
-                        wandb.log(log_data)
+                            "total_spatial_loss": total_spatial_loss,
+                            "total_weighted_spatial_loss": total_weighted_spatial_loss,
+                            **{f"spatial_loss/{k}": v for k, v in spatial_losses.items()},
+                            **{f"weighted_spatial_loss/{k}": v for k, v in weighted_spatial_losses.items()},
+                            "iter": self.iteration_counter,
+                        })
 
             self.iteration_counter += 1
         else:

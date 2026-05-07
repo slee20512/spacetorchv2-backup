@@ -1,13 +1,22 @@
 import torch
 from pathlib import Path
 
-from vissl.models.trunks.vision_transformer import VisionTransformer
-from vissl.data.dataset_catalog import VisslDatasetCatalog
-from vissl.utils.distributed_launcher import launch_distributed
-from vissl.utils.hydra_config import compose_hydra_configuration, convert_to_attrdict
+try:
+    from vissl.models.trunks.vision_transformer import VisionTransformer
+    from vissl.data.dataset_catalog import VisslDatasetCatalog
+    from vissl.utils.distributed_launcher import launch_distributed
+    from vissl.utils.hydra_config import compose_hydra_configuration, convert_to_attrdict
+    from spacetorch.variants.assets.vissl.hooks import spatial_hook_generator
+except Exception:
+    VisionTransformer = None
+    VisslDatasetCatalog = None
+    launch_distributed = None
+    compose_hydra_configuration = None
+    convert_to_attrdict = None
+    spatial_hook_generator = None
+
 from spacetorch.variants.base_arch import BaseArch
 from spacetorch.variants.positions import NetworkPositions
-from spacetorch.variants.assets.vissl.hooks import spatial_hook_generator
 
 
 class Supervised(BaseArch):

@@ -1,0 +1,1091 @@
+nohup: ignoring input
+bash: /ccn2/u/seojinl/miniconda3/envs/seojinl/lib/libtinfo.so.6: no version information available (required by bash)
+======================================================================
+Model: resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr  (spatial_weight=0.25)
+======================================================================
+
+  Epoch: 179  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch179.yaml
+    [RUN] epoch179 / layer2.0 / v1_circular_variance
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:14<04:35, 14.50s/it]batch:  10%|█         | 2/20 [00:14<01:49,  6.08s/it]batch:  15%|█▌        | 3/20 [00:14<00:57,  3.40s/it]batch:  20%|██        | 4/20 [00:15<00:33,  2.12s/it]batch:  25%|██▌       | 5/20 [00:15<00:20,  1.40s/it]batch:  30%|███       | 6/20 [00:15<00:13,  1.04it/s]batch:  35%|███▌      | 7/20 [00:15<00:08,  1.48it/s]batch:  40%|████      | 8/20 [00:16<00:10,  1.11it/s]batch:  50%|█████     | 10/20 [00:17<00:05,  1.85it/s]batch:  55%|█████▌    | 11/20 [00:17<00:04,  2.24it/s]batch:  60%|██████    | 12/20 [00:17<00:03,  2.64it/s]batch:  65%|██████▌   | 13/20 [00:17<00:02,  3.18it/s]batch:  70%|███████   | 14/20 [00:17<00:01,  3.54it/s]batch:  75%|███████▌  | 15/20 [00:17<00:01,  4.15it/s]batch:  80%|████████  | 16/20 [00:18<00:00,  4.76it/s]batch:  85%|████████▌ | 17/20 [00:18<00:00,  5.17it/s]batch:  95%|█████████▌| 19/20 [00:18<00:00,  6.95it/s]batch: 100%|██████████| 20/20 [00:18<00:00,  7.21it/s]batch: 100%|██████████| 20/20 [00:18<00:00,  1.08it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.0', 'selectivity_threshold': 0.7366667268223213, 'cv': [0.24444444444444446, 0.3333333333333333, 0.4222222222222222, 0.5111111111111111, 0.6000000000000001, 0.6888888888888889, 0.7777777777777777, 0.8666666666666667, 0.9555555555555555], 'per_units': [2.308244269043393, 3.3719803114417717, 4.281631985095107, 8.2347017133074, 11.548019185014539, 13.814217556050707, 14.562483477472716, 19.255258884398955, 22.62346261817541], 'per_selective': 44.053431919642854}
+    [RUN] epoch179 / layer2.0 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch179.yaml and layer=layer2.0
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch179 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.0/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.0/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.0/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.0/v1_preference_topk.png
+    [RUN] epoch179 / layer2.0 / v1_preferred_orientations
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch179 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [27.078549390521474, 8.259572100551313, 27.57371908350614, 10.0096100348996, 27.078549390521474], 'card_ind': 0.8173081786454909}
+    [RUN] epoch179 / layer2.1 / v1_circular_variance
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:14<04:29, 14.16s/it]batch:  10%|█         | 2/20 [00:14<01:46,  5.91s/it]batch:  15%|█▌        | 3/20 [00:14<00:55,  3.26s/it]batch:  20%|██        | 4/20 [00:14<00:33,  2.10s/it]batch:  25%|██▌       | 5/20 [00:14<00:20,  1.40s/it]batch:  30%|███       | 6/20 [00:15<00:13,  1.02it/s]batch:  35%|███▌      | 7/20 [00:15<00:11,  1.15it/s]batch:  40%|████      | 8/20 [00:16<00:09,  1.22it/s]batch:  45%|████▌     | 9/20 [00:16<00:06,  1.65it/s]batch:  50%|█████     | 10/20 [00:16<00:04,  2.21it/s]batch:  55%|█████▌    | 11/20 [00:16<00:03,  2.76it/s]batch:  60%|██████    | 12/20 [00:17<00:02,  3.18it/s]batch:  65%|██████▌   | 13/20 [00:17<00:01,  3.81it/s]batch:  70%|███████   | 14/20 [00:17<00:01,  3.98it/s]batch:  75%|███████▌  | 15/20 [00:17<00:01,  4.48it/s]batch:  80%|████████  | 16/20 [00:17<00:00,  4.27it/s]batch:  85%|████████▌ | 17/20 [00:18<00:00,  4.42it/s]batch:  90%|█████████ | 18/20 [00:18<00:00,  5.29it/s]batch:  95%|█████████▌| 19/20 [00:18<00:00,  2.90it/s]batch: 100%|██████████| 20/20 [00:19<00:00,  3.27it/s]batch: 100%|██████████| 20/20 [00:19<00:00,  1.05it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.1', 'selectivity_threshold': 0.7422699594802518, 'cv': [0.24444444444444446, 0.3333333333333333, 0.4222222222222222, 0.5111111111111111, 0.6000000000000001, 0.6888888888888889, 0.7777777777777777, 0.8666666666666667, 0.9555555555555555], 'per_units': [1.2937963284907306, 2.5180526790528455, 4.0398695873457395, 7.100132529088371, 11.543384379708437, 15.638432427801883, 16.206090291110474, 20.116706223828025, 21.5435355535735], 'per_selective': 44.432348134566325}
+    [RUN] epoch179 / layer2.1 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch179.yaml and layer=layer2.1
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch179 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.1/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.1/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.1/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.1/v1_preference_topk.png
+    [RUN] epoch179 / layer2.1 / v1_preferred_orientations
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch179 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [27.504698717224525, 9.41925909188945, 25.1340289831257, 10.437314490535808, 27.504698717224525], 'card_ind': 0.8014342641757475}
+    [RUN] epoch179 / layer2.2 / v1_circular_variance
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:13<04:25, 13.97s/it]batch:  10%|█         | 2/20 [00:14<01:44,  5.82s/it]batch:  15%|█▌        | 3/20 [00:14<00:55,  3.25s/it]batch:  20%|██        | 4/20 [00:14<00:32,  2.05s/it]batch:  25%|██▌       | 5/20 [00:14<00:20,  1.37s/it]batch:  30%|███       | 6/20 [00:14<00:13,  1.04it/s]batch:  35%|███▌      | 7/20 [00:15<00:09,  1.42it/s]batch:  40%|████      | 8/20 [00:15<00:07,  1.64it/s]batch:  50%|█████     | 10/20 [00:15<00:03,  2.74it/s]batch:  55%|█████▌    | 11/20 [00:16<00:04,  2.17it/s]batch:  60%|██████    | 12/20 [00:16<00:03,  2.08it/s]batch:  65%|██████▌   | 13/20 [00:17<00:02,  2.45it/s]batch:  70%|███████   | 14/20 [00:17<00:02,  2.94it/s]batch:  75%|███████▌  | 15/20 [00:17<00:01,  3.30it/s]batch:  80%|████████  | 16/20 [00:17<00:01,  3.91it/s]batch:  85%|████████▌ | 17/20 [00:17<00:00,  4.26it/s]batch:  90%|█████████ | 18/20 [00:17<00:00,  4.54it/s]batch:  95%|█████████▌| 19/20 [00:18<00:00,  5.26it/s]batch: 100%|██████████| 20/20 [00:18<00:00,  5.67it/s]batch: 100%|██████████| 20/20 [00:18<00:00,  1.09it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.2', 'selectivity_threshold': 0.7587937715836467, 'cv': [0.24444444444444446, 0.3333333333333333, 0.4222222222222222, 0.5111111111111111, 0.6000000000000001, 0.6888888888888889, 0.7777777777777777, 0.8666666666666667, 0.9555555555555555], 'per_units': [1.4515486379752964, 3.3749262373216453, 4.3619591367370925, 5.1875967741122, 8.47501651779635, 12.59513494156987, 15.041534061965695, 24.872522960997827, 24.639760731524024], 'per_selective': 39.84599210778062}
+    [RUN] epoch179 / layer2.2 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch179.yaml and layer=layer2.2
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch179 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.2/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.2/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.2/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch179_analysis/layer2.2/v1_preference_topk.png
+    [RUN] epoch179 / layer2.2 / v1_preferred_orientations
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch179 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [24.39815966835911, 10.644910233535755, 28.746181417733048, 11.812589012012982, 24.39815966835911], 'card_ind': 0.7754250075445126}
+
+  Epoch: 189  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch189.yaml
+    [RUN] epoch189 / layer2.0 / v1_circular_variance
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:14<04:26, 14.02s/it]batch:  10%|█         | 2/20 [00:14<01:45,  5.86s/it]batch:  15%|█▌        | 3/20 [00:14<00:55,  3.24s/it]batch:  20%|██        | 4/20 [00:14<00:32,  2.01s/it]batch:  25%|██▌       | 5/20 [00:14<00:20,  1.33s/it]batch:  30%|███       | 6/20 [00:14<00:12,  1.09it/s]batch:  35%|███▌      | 7/20 [00:14<00:08,  1.47it/s]batch:  40%|████      | 8/20 [00:15<00:06,  1.86it/s]batch:  45%|████▌     | 9/20 [00:15<00:04,  2.43it/s]batch:  50%|█████     | 10/20 [00:16<00:05,  1.76it/s]batch:  55%|█████▌    | 11/20 [00:16<00:03,  2.33it/s]batch:  60%|██████    | 12/20 [00:16<00:03,  2.42it/s]batch:  65%|██████▌   | 13/20 [00:16<00:02,  2.98it/s]batch:  70%|███████   | 14/20 [00:17<00:02,  2.96it/s]batch:  75%|███████▌  | 15/20 [00:17<00:01,  3.62it/s]batch:  80%|████████  | 16/20 [00:17<00:00,  4.31it/s]batch:  85%|████████▌ | 17/20 [00:17<00:00,  5.04it/s]batch:  90%|█████████ | 18/20 [00:17<00:00,  4.92it/s]batch:  95%|█████████▌| 19/20 [00:17<00:00,  4.88it/s]batch: 100%|██████████| 20/20 [00:18<00:00,  5.37it/s]batch: 100%|██████████| 20/20 [00:18<00:00,  1.10it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.0', 'selectivity_threshold': 0.7385599564248062, 'cv': [0.24444444444444446, 0.3333333333333333, 0.4222222222222222, 0.5111111111111111, 0.6000000000000001, 0.6888888888888889, 0.7777777777777777, 0.8666666666666667, 0.9555555555555555], 'per_units': [2.3181857064503633, 3.384440430124841, 4.243885011548158, 8.057041356996573, 11.515198784298532, 13.585061363739289, 14.407018461956495, 19.75439408653822, 22.73477479834753], 'per_selective': 44.00086694834184}
+    [RUN] epoch189 / layer2.0 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch189.yaml and layer=layer2.0
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch189 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.0/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.0/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.0/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.0/v1_preference_topk.png
+    [RUN] epoch189 / layer2.0 / v1_preferred_orientations
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch189 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [27.122646289802788, 8.363652025862942, 27.49331130794333, 9.897744086588158, 27.122646289802788], 'card_ind': 0.817386038875489}
+    [RUN] epoch189 / layer2.1 / v1_circular_variance
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:17<05:30, 17.39s/it]batch:  10%|█         | 2/20 [00:17<02:10,  7.23s/it]batch:  15%|█▌        | 3/20 [00:17<01:07,  3.99s/it]batch:  20%|██        | 4/20 [00:17<00:39,  2.47s/it]batch:  25%|██▌       | 5/20 [00:17<00:24,  1.62s/it]batch:  30%|███       | 6/20 [00:18<00:16,  1.16s/it]batch:  35%|███▌      | 7/20 [00:18<00:11,  1.18it/s]batch:  40%|████      | 8/20 [00:18<00:07,  1.60it/s]batch:  45%|████▌     | 9/20 [00:19<00:07,  1.52it/s]batch:  50%|█████     | 10/20 [00:20<00:07,  1.25it/s]batch:  55%|█████▌    | 11/20 [00:20<00:05,  1.59it/s]batch:  60%|██████    | 12/20 [00:20<00:04,  1.89it/s]batch:  65%|██████▌   | 13/20 [00:21<00:02,  2.39it/s]batch:  70%|███████   | 14/20 [00:21<00:02,  2.73it/s]batch:  75%|███████▌  | 15/20 [00:21<00:01,  3.27it/s]batch:  80%|████████  | 16/20 [00:22<00:01,  2.26it/s]batch:  85%|████████▌ | 17/20 [00:22<00:01,  2.64it/s]batch:  90%|█████████ | 18/20 [00:23<00:01,  1.93it/s]batch:  95%|█████████▌| 19/20 [00:23<00:00,  2.45it/s]batch: 100%|██████████| 20/20 [00:23<00:00,  3.14it/s]batch: 100%|██████████| 20/20 [00:23<00:00,  1.18s/it]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.1', 'selectivity_threshold': 0.7430244400810142, 'cv': [0.24444444444444446, 0.3333333333333333, 0.4222222222222222, 0.5111111111111111, 0.6000000000000001, 0.6888888888888889, 0.7777777777777777, 0.8666666666666667, 0.9555555555555555], 'per_units': [1.24593879863997, 2.5543382445535827, 4.00805943835789, 7.273894975443898, 11.059060571716408, 15.949880367711874, 16.176300214078832, 20.30701422994585, 21.42551315955169], 'per_selective': 44.478934151785715}
+    [RUN] epoch189 / layer2.1 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch189.yaml and layer=layer2.1
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch189 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.1/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.1/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.1/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.1/v1_preference_topk.png
+    [RUN] epoch189 / layer2.1 / v1_preferred_orientations
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch189 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [27.815058208893827, 9.7407338845695, 24.793543543543546, 9.835606154099304, 27.815058208893827], 'card_ind': 0.804236599613312}
+    [RUN] epoch189 / layer2.2 / v1_circular_variance
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:11<03:30, 11.10s/it]batch:  15%|█▌        | 3/20 [00:11<00:49,  2.93s/it]batch:  25%|██▌       | 5/20 [00:11<00:22,  1.51s/it]batch:  30%|███       | 6/20 [00:11<00:16,  1.15s/it]batch:  35%|███▌      | 7/20 [00:11<00:11,  1.14it/s]batch:  40%|████      | 8/20 [00:12<00:08,  1.47it/s]batch:  45%|████▌     | 9/20 [00:12<00:05,  1.89it/s]batch:  50%|█████     | 10/20 [00:12<00:05,  1.73it/s]batch:  55%|█████▌    | 11/20 [00:13<00:04,  2.16it/s]batch:  60%|██████    | 12/20 [00:13<00:04,  1.87it/s]batch:  70%|███████   | 14/20 [00:13<00:01,  3.11it/s]batch:  75%|███████▌  | 15/20 [00:14<00:01,  3.55it/s]batch:  80%|████████  | 16/20 [00:14<00:00,  4.22it/s]batch:  85%|████████▌ | 17/20 [00:14<00:00,  4.41it/s]batch:  90%|█████████ | 18/20 [00:14<00:00,  4.74it/s]batch:  95%|█████████▌| 19/20 [00:14<00:00,  5.32it/s]batch: 100%|██████████| 20/20 [00:14<00:00,  6.00it/s]batch: 100%|██████████| 20/20 [00:14<00:00,  1.34it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.2', 'selectivity_threshold': 0.7595848575644387, 'cv': [0.24444444444444446, 0.3333333333333333, 0.4222222222222222, 0.5111111111111111, 0.6000000000000001, 0.6888888888888889, 0.7777777777777777, 0.8666666666666667, 0.9555555555555555], 'per_units': [1.4258535945337654, 3.272070326298685, 4.248544120467092, 5.252016027290803, 8.41811245344718, 12.873810316811499, 14.901444272867653, 24.763577275158706, 24.844571613124618], 'per_selective': 40.19750478316326}
+    [RUN] epoch189 / layer2.2 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch189.yaml and layer=layer2.2
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch189 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.2/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.2/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.2/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch189_analysis/layer2.2/v1_preference_topk.png
+    [RUN] epoch189 / layer2.2 / v1_preferred_orientations
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch189 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [24.293442579899683, 11.104808424590983, 28.531211428871554, 11.777094986738097, 24.293442579899683], 'card_ind': 0.7711809658867093}
+
+  Epoch: 199  config: /ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch199.yaml
+    [RUN] epoch199 / layer2.0 / v1_circular_variance
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:14<04:28, 14.13s/it]batch:  15%|█▌        | 3/20 [00:14<01:03,  3.72s/it]batch:  25%|██▌       | 5/20 [00:14<00:27,  1.84s/it]batch:  35%|███▌      | 7/20 [00:14<00:14,  1.14s/it]batch:  45%|████▌     | 9/20 [00:15<00:08,  1.32it/s]batch:  50%|█████     | 10/20 [00:15<00:07,  1.32it/s]batch:  60%|██████    | 12/20 [00:15<00:04,  1.95it/s]batch:  65%|██████▌   | 13/20 [00:16<00:03,  1.75it/s]batch:  75%|███████▌  | 15/20 [00:16<00:01,  2.63it/s]batch:  85%|████████▌ | 17/20 [00:17<00:00,  3.60it/s]batch:  95%|█████████▌| 19/20 [00:17<00:00,  4.50it/s]batch: 100%|██████████| 20/20 [00:17<00:00,  4.56it/s]batch: 100%|██████████| 20/20 [00:17<00:00,  1.14it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.0', 'selectivity_threshold': 0.7400744115251612, 'cv': [0.24444444444444446, 0.3333333333333333, 0.4222222222222222, 0.5111111111111111, 0.6000000000000001, 0.6888888888888889, 0.7777777777777777, 0.8666666666666667, 0.9555555555555555], 'per_units': [2.267524694258569, 3.4339530664602846, 4.2548754042420605, 7.69536167571683, 11.5635215985245, 13.582281948000713, 14.567790796724351, 19.728017649704626, 22.906673166368066], 'per_selective': 44.08482142857143}
+    [RUN] epoch199 / layer2.0 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch199.yaml and layer=layer2.0
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch199 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.0/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.0/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.0/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.0/v1_preference_topk.png
+    [RUN] epoch199 / layer2.0 / v1_preferred_orientations
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch199 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [27.20623510234017, 8.40246852182562, 27.181871384688034, 10.003189888806002, 27.20623510234017], 'card_ind': 0.8159434158936838}
+    [RUN] epoch199 / layer2.1 / v1_circular_variance
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:11<03:37, 11.43s/it]batch:  10%|█         | 2/20 [00:11<01:26,  4.80s/it]batch:  15%|█▌        | 3/20 [00:11<00:45,  2.69s/it]batch:  20%|██        | 4/20 [00:12<00:30,  1.88s/it]batch:  30%|███       | 6/20 [00:12<00:12,  1.09it/s]batch:  40%|████      | 8/20 [00:13<00:09,  1.26it/s]batch:  50%|█████     | 10/20 [00:13<00:05,  1.93it/s]batch:  60%|██████    | 12/20 [00:14<00:02,  2.74it/s]batch:  65%|██████▌   | 13/20 [00:14<00:02,  3.00it/s]batch:  70%|███████   | 14/20 [00:14<00:01,  3.41it/s]batch:  75%|███████▌  | 15/20 [00:14<00:01,  3.93it/s]batch:  85%|████████▌ | 17/20 [00:14<00:00,  5.00it/s]batch:  90%|█████████ | 18/20 [00:15<00:00,  2.88it/s]batch:  95%|█████████▌| 19/20 [00:15<00:00,  3.19it/s]batch: 100%|██████████| 20/20 [00:16<00:00,  3.67it/s]batch: 100%|██████████| 20/20 [00:16<00:00,  1.24it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.1', 'selectivity_threshold': 0.7453376608812052, 'cv': [0.24444444444444446, 0.3333333333333333, 0.4222222222222222, 0.5111111111111111, 0.6000000000000001, 0.6888888888888889, 0.7777777777777777, 0.8666666666666667, 0.9555555555555555], 'per_units': [1.211205159209996, 2.4929463925836357, 3.928355501813785, 7.1324566706973, 10.696291817815396, 16.138149939540508, 16.12253123740427, 20.759774284562678, 21.51828899637243], 'per_selective': 44.29184271364796}
+    [RUN] epoch199 / layer2.1 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch199.yaml and layer=layer2.1
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch199 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.1/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.1/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.1/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.1/v1_preference_topk.png
+    [RUN] epoch199 / layer2.1 / v1_preferred_orientations
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch199 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [27.755029420361687, 9.549989197707372, 24.589322251451957, 10.3506297101173, 27.755029420361687], 'card_ind': 0.8009938109217533}
+    [RUN] epoch199 / layer2.2 / v1_circular_variance
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+batch:   0%|          | 0/20 [00:00<?, ?it/s]batch:   5%|▌         | 1/20 [00:14<04:35, 14.48s/it]batch:  10%|█         | 2/20 [00:14<01:49,  6.09s/it]batch:  15%|█▌        | 3/20 [00:14<00:57,  3.39s/it]batch:  20%|██        | 4/20 [00:14<00:33,  2.10s/it]batch:  25%|██▌       | 5/20 [00:15<00:20,  1.40s/it]batch:  30%|███       | 6/20 [00:15<00:14,  1.02s/it]batch:  35%|███▌      | 7/20 [00:15<00:09,  1.37it/s]batch:  45%|████▌     | 9/20 [00:16<00:06,  1.73it/s]batch:  50%|█████     | 10/20 [00:17<00:06,  1.47it/s]batch:  55%|█████▌    | 11/20 [00:17<00:04,  1.87it/s]batch:  60%|██████    | 12/20 [00:17<00:03,  2.31it/s]batch:  65%|██████▌   | 13/20 [00:17<00:02,  2.58it/s]batch:  70%|███████   | 14/20 [00:18<00:01,  3.09it/s]batch:  75%|███████▌  | 15/20 [00:18<00:01,  3.55it/s]batch:  80%|████████  | 16/20 [00:18<00:01,  3.99it/s]batch:  85%|████████▌ | 17/20 [00:18<00:00,  4.19it/s]batch:  90%|█████████ | 18/20 [00:19<00:00,  3.40it/s]batch:  95%|█████████▌| 19/20 [00:19<00:00,  4.02it/s]batch: 100%|██████████| 20/20 [00:19<00:00,  1.03it/s]
+/ccn2/u/seojinl/spacetorchv2/analyses/v1_circular_variance.py:83: RuntimeWarning: invalid value encountered in divide
+  R = numerator / denominator
+{'layer': 'layer2.2', 'selectivity_threshold': 0.7617782380008338, 'cv': [0.24444444444444446, 0.3333333333333333, 0.4222222222222222, 0.5111111111111111, 0.6000000000000001, 0.6888888888888889, 0.7777777777777777, 0.8666666666666667, 0.9555555555555555], 'per_units': [1.443767463912118, 2.961425559601747, 4.393592446511253, 5.231608041721728, 8.24220996035629, 12.592174149879455, 14.924394500317756, 25.27891822097586, 24.931909656723793], 'per_selective': 39.94090800382653}
+    [RUN] epoch199 / layer2.2 / v1_preference_and_smoothness_fft
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+==============================================
+Running v1_preference_and_smoothness_fft with config=/ccn2/u/seojinl/spacetorchv2/configs/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_checkpoints/epoch199.yaml and layer=layer2.2
+==============================================
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch199 from cache
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[angles] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[sfs] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+[colors] total_units=401408, final_kept=25088 (TOPK PTP, keep_k=25088)
+
+Saved:
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.2/v1_smoothness_topk.npy
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.2/v1_preference_topk.npz
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.2/v1_smoothness_topk.png
+/ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch199_analysis/layer2.2/v1_preference_topk.png
+    [RUN] epoch199 / layer2.2 / v1_preferred_orientations
+/ccn2/u/seojinl/vissl/vissl/utils/misc.py:17: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+** fvcore version of PathManager will be deprecated soon. **
+** Please migrate to the version in iopath repo. **
+https://github.com/facebookresearch/iopath 
+
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/optim/optim_factory.py:7: FutureWarning: Importing from timm.optim.optim_factory is deprecated, please import via timm.optim
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.optim", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/miniconda3/envs/seojinl/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:18: UserWarning: Overwriting convit_tiny in registry with spacetorch.variants.assets.convit.models.convit_tiny. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_tiny(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:34: UserWarning: Overwriting convit_small in registry with spacetorch.variants.assets.convit.models.convit_small. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_small(pretrained=False, **kwargs):
+/ccn2/u/seojinl/spacetorchv2/spacetorch/variants/assets/convit/models.py:50: UserWarning: Overwriting convit_base in registry with spacetorch.variants.assets.convit.models.convit_base. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  def convit_base(pretrained=False, **kwargs):
+[Warning] Fused window process have not been installed. Please refer to get_started.md for installation.
+Tutel has not been installed. To use Swin-MoE, please install Tutel; otherwise, just ignore this.
+To use FusedLAMB or FusedAdam, please install apex.
+[Eval] Loaded backbone
+  missing: []
+  unexpected: []
+Loaded resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr_epoch199 from cache
+{'layer': 'NA', 'orientation': [0, 45, 90, 135, 180], 'per_units': [24.36096009314026, 10.890185968669112, 28.138026382810633, 12.249867462239731, 24.36096009314026], 'card_ind': 0.7685994656909115}
+
+======================================================================
+All analyses complete. Collecting smoothness values...
+======================================================================
+  [OK] epoch009 / layer2.0: {'angles': 0.4930655951956644, 'sfs': 0.1773160054907643, 'colors': 0.18078008619043762}
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch009_analysis/layer2.1/v1_smoothness_topk.npy
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch009_analysis/layer2.2/v1_smoothness_topk.npy
+  [OK] epoch019 / layer2.0: {'angles': 0.46538493626873645, 'sfs': 0.2188181090998909, 'colors': 0.2733464782529556}
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch019_analysis/layer2.1/v1_smoothness_topk.npy
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch019_analysis/layer2.2/v1_smoothness_topk.npy
+  [OK] epoch029 / layer2.0: {'angles': 0.4890745768759822, 'sfs': 0.2161351258281483, 'colors': 0.30728695919790894}
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch029_analysis/layer2.1/v1_smoothness_topk.npy
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch029_analysis/layer2.2/v1_smoothness_topk.npy
+  [OK] epoch039 / layer2.0: {'angles': 0.5009976949594278, 'sfs': 0.2366924568117224, 'colors': 0.3047501311594615}
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch039_analysis/layer2.1/v1_smoothness_topk.npy
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch039_analysis/layer2.2/v1_smoothness_topk.npy
+  [OK] epoch049 / layer2.0: {'angles': 0.4638925361484863, 'sfs': 0.2321119319111895, 'colors': 0.26653763044826845}
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch049_analysis/layer2.1/v1_smoothness_topk.npy
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch049_analysis/layer2.2/v1_smoothness_topk.npy
+  [OK] epoch059 / layer2.0: {'angles': 0.4209562156113951, 'sfs': 0.2976796580920851, 'colors': 0.2534526783418416}
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch059_analysis/layer2.1/v1_smoothness_topk.npy
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch059_analysis/layer2.2/v1_smoothness_topk.npy
+  [OK] epoch069 / layer2.0: {'angles': 0.44772839757503335, 'sfs': 0.2092756978090109, 'colors': 0.27697998978887134}
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch069_analysis/layer2.1/v1_smoothness_topk.npy
+  [MISSING] /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/epoch069_analysis/layer2.2/v1_smoothness_topk.npy
+  [OK] epoch079 / layer2.0: {'angles': 0.40359023027423985, 'sfs': 0.20328036182024226, 'colors': 0.26122823673604045}
+  [OK] epoch079 / layer2.1: {'angles': 0.3459003755190805, 'sfs': 0.2040898497325015, 'colors': 0.3103050428391362}
+  [OK] epoch079 / layer2.2: {'angles': 0.3368064762656372, 'sfs': 0.2198163434919546, 'colors': 0.209012806688231}
+  [OK] epoch089 / layer2.0: {'angles': 0.4354888391224009, 'sfs': 0.19604115945162706, 'colors': 0.2578026805004726}
+  [OK] epoch089 / layer2.1: {'angles': 0.3410954621453981, 'sfs': 0.21441101922179823, 'colors': 0.22590449715244593}
+  [OK] epoch089 / layer2.2: {'angles': 0.2750142209928406, 'sfs': 0.19650755671912473, 'colors': 0.15682894587316526}
+  [OK] epoch099 / layer2.0: {'angles': 0.3980258933920693, 'sfs': 0.19063991500501323, 'colors': 0.27825121707339984}
+  [OK] epoch099 / layer2.1: {'angles': 0.353594367721166, 'sfs': 0.20134457732359806, 'colors': 0.3003417476830611}
+  [OK] epoch099 / layer2.2: {'angles': 0.31611644698324, 'sfs': 0.18038008375462425, 'colors': 0.19840313599320472}
+  [OK] epoch109 / layer2.0: {'angles': 0.38477568935676787, 'sfs': 0.17157567671401447, 'colors': 0.2615303854851057}
+  [OK] epoch109 / layer2.1: {'angles': 0.3664763645519028, 'sfs': 0.18880291816411615, 'colors': 0.2758037218171586}
+  [OK] epoch109 / layer2.2: {'angles': 0.3061294410020279, 'sfs': 0.17204237284334795, 'colors': 0.20920756282477004}
+  [OK] epoch119 / layer2.0: {'angles': 0.3874395322467575, 'sfs': 0.21292750133490074, 'colors': 0.2635283205883076}
+  [OK] epoch119 / layer2.1: {'angles': 0.3207053544861738, 'sfs': 0.16198621870460236, 'colors': 0.2938059290979545}
+  [OK] epoch119 / layer2.2: {'angles': 0.2592379741028493, 'sfs': 0.18228361261672033, 'colors': 0.21343913118208674}
+
+Saved smoothness data to: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_tdann_swappedon_mixup_lw025_lowlr/smoothness_across_epochs.npz
+Keys: ['layer2.0__angles__epochs', 'layer2.0__angles__smoothness', 'layer2.0__sfs__epochs', 'layer2.0__sfs__smoothness', 'layer2.0__colors__epochs', 'layer2.0__colors__smoothness', 'layer2.1__angles__epochs', 'layer2.1__angles__smoothness', 'layer2.1__sfs__epochs', 'layer2.1__sfs__smoothness', 'layer2.1__colors__epochs', 'layer2.1__colors__smoothness', 'layer2.2__angles__epochs', 'layer2.2__angles__smoothness', 'layer2.2__sfs__epochs', 'layer2.2__sfs__smoothness', 'layer2.2__colors__epochs', 'layer2.2__colors__smoothness']
+
+Done.

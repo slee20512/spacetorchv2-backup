@@ -2,14 +2,25 @@ from .base_arch import BaseArch
 from .tdann import TDANN
 from .dinov2 import DINOv2
 from .mocov3 import MoCov3
-from .supervised import Supervised
-from .simclr import SimCLR
+try:
+    from .supervised import Supervised
+except Exception:
+    Supervised = None
+try:
+    from .simclr import SimCLR
+except Exception:
+    SimCLR = None
 from .mae import MAE
 from .swinv2_simmim import SwinV2SimMIM
 from .swin_moby import SwinMoBY
 from .cvt import CvT
 from .convit import ConViT
-
+from .mocov3_resnet import MoCov3ResNet
+from .mocov2_resnet import MoCov2ResNet
+from .mocov3_resnet_mixup import MoCov3ResNetMixup, MoCov3ResNetTDANN
+from .mocov3_resnet18 import MoCov3ResNet18
+from .mocov2_resnet_imagenet import MoCov2ResNetImageNet
+from .mocov2_resnet_imagenet_rotation import MoCov2ResNetImageNetRotation
 
 OUTPUT_DIMS_FOR_224_INPUTS = {
     "resnet18": {
@@ -188,6 +199,34 @@ OUTPUT_DIMS_FOR_224_INPUTS = {
         "stage2.blocks.8.attn": (384, 14, 14),
         "stage2.blocks.9.attn": (384, 14, 14),
     },
+    "resnet18": {
+        "layer1.0": (64, 56, 56),
+        "layer1.1": (64, 56, 56),
+        "layer2.0": (128, 28, 28),
+        "layer2.1": (128, 28, 28),
+        "layer3.0": (256, 14, 14),
+        "layer3.1": (256, 14, 14),
+        "layer4.0": (512, 7, 7),
+        "layer4.1": (512, 7, 7),
+    },
+    "resnet50": {
+        "layer1.0": (256, 56, 56),
+        "layer1.1": (256, 56, 56),
+        "layer1.2": (256, 56, 56),
+        "layer2.0": (512, 28, 28),
+        "layer2.1": (512, 28, 28),
+        "layer2.2": (512, 28, 28),
+        "layer2.3": (512, 28, 28),
+        "layer3.0": (1024, 14, 14),
+        "layer3.1": (1024, 14, 14),
+        "layer3.2": (1024, 14, 14),
+        "layer3.3": (1024, 14, 14),
+        "layer3.4": (1024, 14, 14),
+        "layer3.5": (1024, 14, 14),
+        "layer4.0": (2048, 7, 7),
+        "layer4.1": (2048, 7, 7),
+        "layer4.2": (2048, 7, 7),
+    },
 }
 
 
@@ -195,13 +234,20 @@ VARIANT_MAPPING = {
     "tdann": TDANN(),
     "dinov2": DINOv2(),
     "mocov3": MoCov3(),
-    "supervised": Supervised(),
-    "simclr": SimCLR(),
+    **({"supervised": Supervised()} if Supervised is not None else {}),
+    **({"simclr": SimCLR()} if SimCLR is not None else {}),
     "mae": MAE(),
     "swinv2_simmim": SwinV2SimMIM(),
     "swin_moby": SwinMoBY(),
     "cvt": CvT(),
     "convit": ConViT(),
+    "mocov3_resnet": MoCov3ResNet(),
+    "mocov2_resnet": MoCov2ResNet(),
+    "mocov3_resnet_mixup": MoCov3ResNetMixup(),
+    "mocov3_resnet_tdann": MoCov3ResNetTDANN(),
+    "mocov3_resnet18": MoCov3ResNet18(),
+    "mocov2_resnet_imagenet": MoCov2ResNetImageNet(),
+    "mocov2_resnet_imagenet_rotation": MoCov2ResNetImageNetRotation(),
 }
 
 

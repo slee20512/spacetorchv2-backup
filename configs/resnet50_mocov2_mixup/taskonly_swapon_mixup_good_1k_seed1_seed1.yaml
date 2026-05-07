@@ -1,0 +1,43 @@
+name: resnet50_mocov2_mixup_swapon_mixup_good_1k_seed1_seed1
+output_dir:  /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup_swapon_mixup_good_1k_seed1_seed1
+initial_position_dir:  /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup/positions/swappedon_mixups_good_1k_seed1_swapseed1
+
+wandb: False
+spatial_loss:
+  name: 2d_spatial_correlation
+  spatial_weight:
+    layer1.0: 0.0
+    layer1.1: 0.0
+    layer1.2: 0.0
+    layer2.0: 0.0
+    layer2.1: 0.0
+    layer2.2: 0.0
+    layer2.3: 0.0
+    layer3.0: 0.0
+    layer3.1: 0.0
+    layer3.2: 0.0
+    layer3.3: 0.0
+    layer3.4: 0.0
+    layer3.5: 0.0
+    layer4.0: 0.0
+    layer4.1: 0.0
+    layer4.2: 0.0
+
+  position_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_mixup/positions/swappedon_mixup_good_1k_seed1_swapseed1/
+
+swapopt:
+  num_steps: 100000000
+  steps_per_neighborhood: 500
+variant:
+  name: mocov2_resnet
+  architecture: resnet50
+  setup:
+    train: /ccn2/u/seojinl/spacetorchv2/moco-v2/main_moco.py
+    model: /ccn2/u/seojinl/spacetorchv2/moco-v2/main_moco.py
+    eval_model: ""
+    config: ""
+    eval: /ccn2/u/seojinl/spacetorchv2/moco-v2/main_lincls.py
+  params:
+    config: ""
+    pretrained_weights: /ccn2/u/seojinl/spacetorchv2/trained_weights/resnet50_mocov2_mixup_checkpoint_0199.pth.tar
+    dataset_path: /data2/seojinl/mixup_1_3M_384/

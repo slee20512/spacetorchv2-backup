@@ -1,0 +1,28 @@
+name: resnet18_simclr_mixup_retrain_phase30
+output_dir: checkpoints/resnet18_simclr_mixup_retrain_phase30
+wandb: False
+
+spatial_loss:
+  name: 2d_spatial_correlation
+  spatial_weight:
+    layer1.0: 0.0
+    layer1.1: 0.0
+    layer2.0: 0.0
+    layer2.1: 0.0
+    layer3.0: 0.0
+    layer3.1: 0.0
+    layer4.0: 0.0
+    layer4.1: 0.0
+  position_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet18_simclr_mixup_retrain_phase30/positions
+
+swapopt:
+  num_steps: 100000000
+  steps_per_neighborhood: 500
+
+variant:
+  name: simclr
+  architecture: resnet18
+  params:
+    config: simclr_config
+    pretrained_weights: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet18_simclr_mixup_retrain_syncbn/checkpoints/model_phase30.torch
+    dataset_path: /data/ynshah/imagenet/

@@ -1,0 +1,45 @@
+name: resnet50_mocov2_imagenet_lw0025_fresh_v2_eval_epoch24
+output_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_imagenet_lw0025_fresh_v2_eval_epoch24
+
+wandb: False
+
+spatial_loss:
+  name: 2d_spatial_correlation
+  spatial_weight:
+    layer1.0: 0.25
+    layer1.1: 0.25
+    layer1.2: 0.25
+    layer2.0: 0.25
+    layer2.1: 0.25
+    layer2.2: 0.25
+    layer2.3: 0.25
+    layer3.0: 0.25
+    layer3.1: 0.25
+    layer3.2: 0.25
+    layer3.3: 0.25
+    layer3.4: 0.25
+    layer3.5: 0.25
+    layer4.0: 0.25
+    layer4.1: 0.25
+    layer4.2: 0.25
+  position_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_imagenet/positions/swappedon_imagenet_1000_swapseed0
+
+swapopt:
+  num_steps: 100000000
+  steps_per_neighborhood: 500
+
+variant:
+  name: mocov2_resnet_imagenet
+  architecture: resnet50
+  setup:
+    train: /ccn2/u/seojinl/spacetorchv2/spacetorch/variants/mocov2_resnet_imagenet.py
+    model: /ccn2/u/seojinl/spacetorchv2/spacetorch/variants/mocov2_resnet_imagenet.py
+    eval_model: ""
+    config: ""
+    eval: /ccn2/u/seojinl/spacetorchv2/moco-v2/main_lincls.py
+  params:
+    config: ""
+    pretrained_weights: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov2_imagenet_lw0025_fresh_v2/checkpoint_0024.pth
+    resume_path: ""
+    lr: 0.03
+    dataset_path: /data/ynshah/imagenet/

@@ -242,6 +242,54 @@ def get_spatial_tensorboard_hook(cfg):
     )
 
 
+class WandbMetricsHook(ClassyHook):
+    """Log training loss and lr to wandb each LOG_FREQUENCY steps (primary rank only)."""
+
+    on_start = ClassyHook._noop
+    on_forward = ClassyHook._noop
+    on_loss_and_meter = ClassyHook._noop
+    on_backward = ClassyHook._noop
+    on_step = ClassyHook._noop
+    on_phase_end = ClassyHook._noop
+    on_end = ClassyHook._noop
+    on_exception = ClassyHook._noop
+
+    def on_phase_start(self, task: "tasks.ClassyTask") -> None:
+        """Init wandb inside the worker process (rank 0 only) on first training phase."""
+        if not is_primary() or not task.train:
+            return
+        try:
+            import wandb
+        except ImportError:
+            return
+        if wandb.run is not None:
+            return
+        run_name = task.config.get("NAME", "spacetorch-run")
+        try:
+            wandb.init(project="spacetorch-simclr", name=run_name, resume="allow")
+        except Exception as e:
+            print(f"[wandb] init failed: {e}")
+
+    def on_update(self, task: "tasks.ClassyTask") -> None:
+        try:
+            import wandb
+        except ImportError:
+            return
+        if wandb.run is None or not is_primary():
+            return
+        iteration = task.iteration
+        if iteration % task.config["LOG_FREQUENCY"] != 0:
+            return
+        log_dict = {
+            "train/loss": round(task.last_batch.loss.data.cpu().item(), 5),
+            "train/lr": round(task.optimizer.options_view.lr, 5),
+        }
+        if hasattr(task.last_batch, "spatial_loss"):
+            for layer, loss in task.last_batch.spatial_loss.items():
+                log_dict[f"train/spatial_loss/{layer}"] = round(loss.data.cpu().item(), 5)
+        wandb.log(log_dict, step=iteration)
+
+
 def spatial_hook_generator(cfg: AttrDict) -> List[ClassyHook]:
     hooks = []
 
@@ -306,6 +354,7 @@ def spatial_hook_generator(cfg: AttrDict) -> List[ClassyHook]:
             FreezeParametersHook(),
             LogLossMetricsCheckpointHook(world_size),
             LogLossLrEtaHook(checkpoint_folder, rolling_btime_freq),
+            WandbMetricsHook(),
         ]
     )
 

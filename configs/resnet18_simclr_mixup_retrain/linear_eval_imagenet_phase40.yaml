@@ -1,0 +1,11 @@
+name: resnet18_simclr_mixup_retrain_linear_eval_phase40
+
+output_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet18_simclr_mixup_retrain_linear_eval_phase40
+
+variant:
+  name: simclr
+  architecture: resnet18
+  params:
+    config: simclr_config
+    pretrained_weights: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet18_simclr_mixup_retrain/checkpoints/model_phase40.torch
+    dataset_path: /data/ynshah/imagenet/

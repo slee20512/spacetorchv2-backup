@@ -11,6 +11,8 @@ from spacetorch.datasets import DatasetRegistry
 from spacetorch.types import AggMode
 from spacetorch.utils.generic_utils import load_pickle, write_pickle
 from spacetorch.maps.smoother import Smoother, KernelParams
+# from spacetorch.maps.smoother import KernelParams
+# from spacetorch.maps.smoother_gaussian import GaussianCircularSmoother
 from spacetorch.maps.v1_map import V1Map
 from spacetorch.feature_extractor import get_features_from_layer
 
@@ -92,7 +94,8 @@ def get_sine_tissue(
             normalize_to_ringach_firing_rates=normalize_to_ringach_firing_rates,
             is_swinv2=is_swinv2
         )
-        # write_pickle(cache_loc, responses)
+        cache_loc.parent.mkdir(parents=True, exist_ok=True)
+        write_pickle(cache_loc, responses)
 
     return V1Map(
         positions.coordinates,

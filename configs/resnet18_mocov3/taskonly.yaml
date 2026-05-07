@@ -1,0 +1,35 @@
+name: resnet50_mocov3_imagenet
+output_dir: checkpoints/resnet50_mocov3_imagenet
+wandb: False
+spatial_loss:
+  name: 2d_spatial_correlation
+  spatial_weight:
+    blocks.0.attn: 0.
+    blocks.1.attn: 0.
+    blocks.2.attn: 0.
+    blocks.3.attn: 0.
+    blocks.4.attn: 0.
+    blocks.5.attn: 0.
+    blocks.6.attn: 0.
+    blocks.7.attn: 0.
+    blocks.8.attn: 0.
+    blocks.9.attn: 0.
+    blocks.10.attn: 0.
+    blocks.11.attn: 0.
+  position_dir: checkpoints/resnet50_mocov3_imagenet/positions
+swapopt:
+  num_steps: 100000000
+  steps_per_neighborhood: 500
+variant:
+  name: mocov3
+  architecture: resnet50
+  setup:
+    train: ../moco-v3/main_moco.py
+    model: ../moco-v3/main_moco.py
+    # eval_model: ../moco-v3/vits.py
+    config: ""
+    eval: ../moco-v3/main_lincls.py
+  params:
+    config: ""
+    pretrained_weights: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet50_mocov3_imagenet/r-50-1000ep.pth.tar
+    dataset_path: /data/ynshah/imagenet/

@@ -25,7 +25,7 @@ def dist_collect(x):
     x = x.contiguous()
     out_list = [torch.zeros_like(x, device=x.device, dtype=x.dtype).contiguous()
                 for _ in range(dist.get_world_size())]
-    out_list = functional.all_gather(out_list, x)
+    dist.all_gather(out_list, x)
     return torch.cat(out_list, dim=0).contiguous()
 
 

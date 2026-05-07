@@ -1,0 +1,68 @@
+name: resnet18_simclr_mixup_linear_eval
+
+output_dir: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet18_simclr_mixup_linear_eval
+
+variant:
+  name: linear_image_classification
+  architecture: resnet18
+  params:
+    config: linear_image_classification
+    pretrained_weights: /ccn2/u/seojinl/spacetorchv2/checkpoints/resnet18_simclr_mixup/checkpoints/model_final_checkpoint_phase199.torch
+
+    config_override:
+
+      # -------------------------
+      # Distributed
+      # -------------------------
+      - config.DISTRIBUTED.NUM_NODES=1
+      - config.DISTRIBUTED.NUM_PROC_PER_NODE=4
+      - config.DISTRIBUTED.RUN_ID=localhost:50023
+      - config.MODEL.SYNC_BN_CONFIG.CONVERT_BN_TO_SYNC_BN=False
+
+      # -------------------------
+      # AMP
+      # -------------------------
+      - config.MODEL.AMP_PARAMS.USE_AMP=True
+      - config.MODEL.AMP_PARAMS.AMP_TYPE=pytorch
+
+      # -------------------------
+      # Dataset = ImageNet
+      # -------------------------
+      - config.DATA.TRAIN.DATA_PATHS=[/data/ynshah/imagenet/train]
+      - config.DATA.TRAIN.DATASET_NAMES=[imagenet1k_folder]
+      - config.DATA.TRAIN.DATA_SOURCES=[disk_folder]
+
+      - config.DATA.TEST.DATA_PATHS=[/data/ynshah/imagenet/val]
+      - config.DATA.TEST.DATASET_NAMES=[imagenet1k_folder]
+      - config.DATA.TEST.DATA_SOURCES=[disk_folder]
+
+      # -------------------------
+      # Freeze trunk
+      # -------------------------
+      - config.MODEL.FREEZE_TRUNK_ONLY=True
+
+      # -------------------------
+      # Head
+      # -------------------------
+      - config.MODEL.HEAD.PARAMS.NUM_CLASSES=1000
+
+      # -------------------------
+      # Batch size
+      # -------------------------
+      - config.DATA.TRAIN.BATCHSIZE_PER_REPLICA=128
+      - config.DATA.TEST.BATCHSIZE_PER_REPLICA=128
+
+      # -------------------------
+      # Optimizer
+      # -------------------------
+      - config.OPTIMIZER.name=sgd
+      - config.OPTIMIZER.base_lr=0.1
+      - config.OPTIMIZER.momentum=0.9
+      - config.OPTIMIZER.weight_decay=0.0
+      - config.OPTIMIZER.num_epochs=100
+
+      # -------------------------
+      # Checkpointing
+      # -------------------------
+      - config.CHECKPOINT.CHECKPOINT_FREQUENCY=10
+      - config.LOG_FREQUENCY=100

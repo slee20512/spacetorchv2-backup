@@ -81,9 +81,9 @@ def main():
         if not (save_dir / f"smoothed_map_{name}.png").exists():
             flag = False
 
-    if not flag:
-        print(f"All smoothed maps already exist in {save_dir}, exiting...")
-        return
+    # if not flag:
+    #     print(f"All smoothed maps already exist in {save_dir}, exiting...")
+    #     return
 
     v1_tissue = get_sine_tissue(
         cfg.name,

@@ -54,9 +54,8 @@ def corrcoef(x):
     c = c / (x.size(1) - 1)
 
     # normalize covariance matrix
-    d = torch.diag(c)
-    stddev = torch.pow(d, 0.5)
-    stddev[stddev == 0] = 1
+    d = torch.diag(c).detach()
+    stddev = torch.sqrt(d.clamp(min=1e-8))
     c = c.div(stddev.expand_as(c))
     c = c.div(stddev.expand_as(c).t())
 
@@ -99,6 +98,8 @@ def pearsonr(x, y):
     ym = y.sub(mean_y)
     r_num = xm.dot(ym)
     r_den = torch.norm(xm, 2) * torch.norm(ym, 2)
+    if r_den == 0:
+        return torch.tensor(0.0, device=x.device, dtype=x.dtype)
     r_val = r_num / r_den
     return r_val
 

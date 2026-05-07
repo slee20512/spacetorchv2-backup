@@ -16,7 +16,8 @@ spatial_loss:
     layers.2.blocks.5.attn_output: 0.25
     layers.3.blocks.0.attn_output: 0.25
     layers.3.blocks.1.attn_output: 0.25
-  position_dir: checkpoints/swin_tiny_a_moby_imagenet/positions/swappedon_SineGrating2019
+  position_dir: checkpoints/swin_tiny_a_moby_imagenet_swapopt_lwx1/positions/
+  # checkpoints/swin_tiny_a_moby_imagenet/positions/swappedon_SineGrating2019
 swapopt:
   num_steps: 100000000
   steps_per_neighborhood: 500

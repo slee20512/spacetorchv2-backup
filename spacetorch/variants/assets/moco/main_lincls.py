@@ -174,11 +174,15 @@ def main_worker(gpu, ngpus_per_node, args):
             state_dict = checkpoint['state_dict']
             for k in list(state_dict.keys()):
                 # retain only base_encoder up to before the embedding layer
-                if k.startswith('module.model.base_encoder') and not k.startswith('module.model.base_encoder.%s' % linear_keyword):
-                    # remove prefix
+                # support both module.model.base_encoder. and module.base_encoder. prefixes
+                if k.startswith('module.model.base_encoder.') and not k.startswith('module.model.base_encoder.%s' % linear_keyword):
                     state_dict[k[len("module.model.base_encoder."):]] = state_dict[k]
-                # delete renamed or unused k
-                del state_dict[k]
+                    del state_dict[k]
+                elif k.startswith('module.base_encoder.') and not k.startswith('module.base_encoder.%s' % linear_keyword):
+                    state_dict[k[len("module.base_encoder."):]] = state_dict[k]
+                    del state_dict[k]
+                else:
+                    del state_dict[k]
 
             args.start_epoch = 0
             msg = model.load_state_dict(state_dict, strict=False)
@@ -447,9 +451,16 @@ def sanity_check(state_dict, pretrained_weights, linear_keyword):
         if '%s.weight' % linear_keyword in k or '%s.bias' % linear_keyword in k:
             continue
 
-        # name in pretrained model
-        k_pre = 'module.model.base_encoder.' + k[len('module.'):] \
-            if k.startswith('module.') else 'module.model.base_encoder.' + k
+        # name in pretrained model — try both prefix conventions
+        k_base = k[len('module.'):] if k.startswith('module.') else k
+        k_pre = None
+        for prefix in ('module.model.base_encoder.', 'module.base_encoder.', 'base_encoder.'):
+            candidate = prefix + k_base
+            if candidate in state_dict_pre:
+                k_pre = candidate
+                break
+        assert k_pre is not None, \
+            'Could not find {} in pretrained checkpoint.'.format(k)
 
         assert ((state_dict[k].cpu() == state_dict_pre[k_pre]).all()), \
             '{} is changed in linear classifier training.'.format(k)

@@ -1,13 +1,17 @@
 import argparse
+import os
 
-from spacetorch.configs import get_cfg
-from spacetorch.variants import get_variant
+# Must be set before any torch.cuda.is_available() call to avoid initializing
+# the CUDA driver (cuInit) in the main process before forking GPU workers.
+# Without this, is_available() calls cudaGetDeviceCount → cuInit, which poisons
+# forked children with _cuda_isInBadFork=True.
+os.environ.setdefault("PYTORCH_NVML_BASED_CUDA_CHECK", "1")
 
 
 def get_args_parser(add_help: bool = True):
     parser = argparse.ArgumentParser("SpaceTorch Evaluation", add_help=add_help)
     parser.add_argument("--config", default="", metavar="FILE", help="path to config file")
-    parser.add_argument("--local-rank", default=0, type=int, help="Variable for distributed computing.")
+    parser.add_argument("--local-rank", default=int(os.environ.get("LOCAL_RANK", 0)), type=int, help="Variable for distributed computing.")
     parser.add_argument(
         "opts",
         help="""
@@ -22,6 +26,9 @@ For python-based LazyConfig, use "path.key=value".
 
 
 def main(args):
+    from spacetorch.configs import get_cfg
+    from spacetorch.variants import get_variant
+
     cfg = get_cfg(args)
 
     variant = get_variant(cfg.variant.name)

@@ -74,6 +74,7 @@ def get_preferred_orientations(tissue: TissueMap, layer: str):
     tissue.reset_unit_mask()
     da = tissue.responses._data
     vals = da.groupby("angles").mean().argmax(axis=0).values
+    # vals = (vals + 4) % 8  # shift so that horizontal is 0, then mod to wrap around
     counts = np.array(
         [
             np.sum(vals == 4),  # horizontal
